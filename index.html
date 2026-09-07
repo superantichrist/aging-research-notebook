@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fafaf8">
+  <meta name="description" content="인간의 정상 유지와 노화, 분자 구조에서 제어 회로까지. 근거와 질문을 함께 쌓아가는 공개 연구 노트.">
+  <title>노화 연구 노트</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+  <link rel="stylesheet" href="./assets/style.css">
+  <script src="./assets/app.js" defer></script>
+</head>
+<body>
+  <svg class="icon-definitions" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+    <symbol id="i-board" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M9 4v16M15 4v16"/></symbol>
+    <symbol id="i-table" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M3 15h18M9 10v10"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9Z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-5-5 5 5-5 5"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14M10 4H5a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2h13a2 2 0 0 0 2-2v-5"/></symbol>
+    <symbol id="i-bookmark" viewBox="0 0 24 24"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1Z"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m16 8-2.5 5.5L8 16l2.5-5.5Z"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m9 15 6-6m-6 9-1 1a4.25 4.25 0 0 1-6-6l4-4a4.25 4.25 0 0 1 6 0m0 6a4.25 4.25 0 0 0 6 0l4-4a4.25 4.25 0 0 0-6-6l-1 1"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-github" viewBox="0 0 24 24"><path d="M9 19c-4.3 1.3-4.3-2-6-2m12 5v-3.9a3.4 3.4 0 0 0-.9-2.6c3-.4 6.1-1.5 6.1-6.8A5.3 5.3 0 0 0 18.8 5a4.8 4.8 0 0 0-.1-3.7s-1.1-.4-3.7 1.4a12.9 12.9 0 0 0-6.7 0C5.7.9 4.6 1.3 4.6 1.3A4.8 4.8 0 0 0 4.5 5 5.3 5.3 0 0 0 3 8.7c0 5.3 3.1 6.4 6.1 6.8a3.4 3.4 0 0 0-.9 2.6V22"/></symbol>
+  </defs></svg>
+  <a class="skip-link" href="#main">본문으로 이동</a>
+  <aside class="sidebar" id="sidebar" aria-label="주 탐색">
+    <a class="brand" href="#board"><span class="brand-mark" aria-hidden="true">🧬</span><span>노화 연구 노트<small>RESEARCH WORKSPACE</small></span></a>
+    <div class="workspace-label">내 연구 공간</div>
+    <nav class="primary-nav">
+      <a href="#board" data-nav="board"><svg class="icon"><use href="#i-board"/></svg>지식 보드<span class="nav-count" id="nav-card-count">—</span></a>
+      <a href="#direction" data-nav="direction"><svg class="icon"><use href="#i-compass"/></svg>연구 방향</a>
+      <a href="#reports" data-nav="reports"><svg class="icon"><use href="#i-file"/></svg>리포트 아카이브<span class="nav-count" id="nav-report-count">—</span></a>
+      <a href="#updates" data-nav="updates"><svg class="icon"><use href="#i-clock"/></svg>진행 기록</a>
+      <a href="#bookmarks" data-nav="bookmarks"><svg class="icon"><use href="#i-bookmark"/></svg>저장한 노트<span class="nav-count" id="nav-bookmark-count">0</span></a>
+    </nav>
+    <div class="sidebar-topics"><div class="workspace-label">연구의 축</div><div id="sidebar-columns"></div></div>
+    <div class="sidebar-bottom"><span class="live-dot"></span>생각과 근거가 쌓이는 공간<p>확인된 사실과 아직 열린 질문을<br>함께 기록합니다.</p><a id="repo-sidebar" href="https://github.com/superantichrist/aging-research-notebook" target="_blank" rel="noopener noreferrer"><svg class="icon"><use href="#i-github"/></svg>GitHub에서 기록 보기<svg class="icon small"><use href="#i-external"/></svg></a></div>
+  </aside>
+  <div class="page-shell">
+    <header class="topbar"><div class="breadcrumbs"><button class="icon-button mobile-menu" id="menu-toggle" aria-label="탐색 메뉴 열기" aria-expanded="false" aria-controls="sidebar"><svg class="icon"><use href="#i-menu"/></svg></button><span>연구 공간</span><span class="breadcrumb-divider">/</span><strong id="breadcrumb-current">지식 보드</strong></div><div class="public-label"><span class="live-dot"></span>공개 연구 노트</div></header>
+    <main id="main" tabindex="-1">
+      <section class="hero" aria-labelledby="page-title"><div class="eyebrow">UNDERSTANDING AGING, ONE QUESTION AT A TIME</div><h1 id="page-title"><span class="title-emoji" aria-hidden="true">🧬</span>노화 연구 노트</h1><p class="hero-description" id="page-description">인간의 정상 유지와 노화를 이해하고, 검증 가능한 제어점을 찾기 위한 연구 기록.</p><div class="hero-meta"><span id="meta-updated">기록을 불러오는 중</span><span class="meta-divider"></span><span id="meta-count">근거와 질문을 함께 연결합니다</span></div></section>
+      <section class="research-thread" aria-label="연구를 연결하는 질문"><span class="thread-label">하나의 질문을 따라</span><div class="thread-steps"><span>분자 구조</span><svg class="icon"><use href="#i-arrow"/></svg><span>조절 회로</span><svg class="icon"><use href="#i-arrow"/></svg><span>세포의 정상 유지</span><svg class="icon"><use href="#i-arrow"/></svg><strong>노화의 제어점</strong></div></section>
+      <section class="library" aria-labelledby="section-title"><div class="section-heading"><div><span class="section-kicker" id="section-kicker">THE KNOWLEDGE BOARD</span><h2 id="section-title">이해를 쌓고, 다음 질문을 찾기</h2></div><span class="section-note" id="section-note">답이 바뀌면, 기록도 함께 바뀝니다.</span></div>
+        <div class="toolbar"><div class="view-tabs" role="group" aria-label="노트 보기 방식"><button type="button" class="view-tab active" data-view="board" aria-pressed="true"><svg class="icon"><use href="#i-board"/></svg>보드</button><button type="button" class="view-tab" data-view="table" aria-pressed="false"><svg class="icon"><use href="#i-table"/></svg>표</button><button type="button" class="view-tab" data-view="gallery" aria-pressed="false"><svg class="icon"><use href="#i-grid"/></svg>갤러리</button></div><div class="toolbar-right"><div class="search-field"><svg class="icon"><use href="#i-search"/></svg><input id="search" type="search" placeholder="노트와 리포트 검색" aria-label="노트와 리포트 전체 내용 검색" autocomplete="off"><kbd>/</kbd></div><button type="button" class="new-page-button" id="new-page"><span aria-hidden="true">＋</span> 새 페이지</button></div></div>
+        <div class="draft-bar" id="draft-bar" hidden><span id="draft-message">이 기기에 저장된 편집 초안 · 공개본에는 아직 반영되지 않음</span><button type="button" id="publish-draft" hidden>GitHub에 게시</button><button type="button" id="export-draft">변경 파일 내보내기</button></div>
+        <div class="filter-row"><div class="filters"><label class="filter-select"><span>주제</span><select id="tag-filter" aria-label="주제로 필터"><option value="">전체</option></select></label><label class="filter-select"><span>상태</span><select id="status-filter" aria-label="상태로 필터"><option value="">전체</option></select></label><button type="button" class="clear-filters" id="clear-filters" hidden>필터 초기화</button></div><span class="result-count" id="result-count" role="status" aria-live="polite"></span></div>
+        <div id="content" aria-busy="true"><div class="loading-state"><span class="loading-dot"></span>연구 기록을 불러오고 있습니다.</div></div>
+      </section>
+      <div class="data-tools"><span>기록 관리</span><button type="button" id="export-data">JSON 내보내기</button><button type="button" id="import-data">JSON 가져오기</button><button type="button" id="reset-data">공개 원본으로 되돌리기</button><a id="edit-github" href="https://github.com/superantichrist/aging-research-notebook/edit/main/data/research.json" target="_blank" rel="noopener noreferrer">GitHub 원본 편집 <svg class="icon small"><use href="#i-external"/></svg></a><input type="file" id="import-file" accept=".json,application/json" hidden></div>
+      <footer class="page-footer"><span>인간을 이해하기 위한, 계속 쓰이는 노트.</span><span>출처 · 가설 · 검증을 구분해 기록합니다.</span></footer>
+    </main>
+  </div>
+  <dialog id="detail-dialog" aria-labelledby="detail-title"><div class="dialog-toolbar"><span id="detail-breadcrumb">연구 노트</span><div><button class="icon-button" id="copy-link" aria-label="이 기록의 링크 복사" title="링크 복사"><svg class="icon"><use href="#i-link"/></svg></button><button class="icon-button" id="close-dialog" aria-label="상세 내용 닫기"><svg class="icon"><use href="#i-close"/></svg></button></div></div><div class="dialog-content" id="detail-content"></div></dialog>
+  <dialog id="editor-dialog" aria-labelledby="editor-title"><div class="dialog-toolbar"><span>페이지 편집</span><button type="button" class="icon-button" id="close-editor" aria-label="편집 닫기"><svg class="icon"><use href="#i-close"/></svg></button></div><form id="editor-form" class="editor-form"><h2 id="editor-title">새 페이지</h2><p class="editor-help">편집 내용은 먼저 이 기기에 저장됩니다. 공개 사이트 반영은 별도 게시가 필요합니다.</p><div id="editor-fields"></div><p id="editor-error" class="form-error" role="alert"></p><div class="editor-actions"><button type="button" class="danger-button" id="delete-page" hidden>페이지 삭제</button><button type="button" class="small-button" id="cancel-editor">취소</button><button type="submit" class="save-button">이 기기에 저장</button></div></form></dialog>
+  <dialog id="confirm-dialog" aria-labelledby="confirm-title"><div class="confirm-content"><h2 id="confirm-title">변경 확인</h2><p id="confirm-message"></p><div class="confirm-actions"><button type="button" class="small-button" id="confirm-cancel">취소</button><button type="button" class="save-button" id="confirm-ok">계속</button></div></div></dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

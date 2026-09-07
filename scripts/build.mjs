@@ -1,0 +1,11 @@
+import { mkdir, copyFile, cp, readFile } from 'node:fs/promises';
+import { validate } from './schema.mjs';
+const root = new URL('../', import.meta.url);
+const data = JSON.parse(await readFile(new URL('data/research.json', root), 'utf8'));
+const errors = validate(data);
+if (errors.length) throw new Error(errors.join('\n'));
+await mkdir(new URL('_site/data/', root), { recursive: true });
+for (const file of ['index.html', '.nojekyll']) await copyFile(new URL(file, root), new URL(`_site/${file}`, root));
+await copyFile(new URL('data/research.json', root), new URL('_site/data/research.json', root));
+for (const dir of ['assets', 'reports']) await cp(new URL(dir, root), new URL(`_site/${dir}`, root), { recursive: true });
+console.log('공개 사이트 파일을 _site에 준비했습니다.');

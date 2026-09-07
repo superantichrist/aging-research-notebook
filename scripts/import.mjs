@@ -1,0 +1,12 @@
+import { readFile, mkdir, writeFile, copyFile } from 'node:fs/promises';
+import { validate } from './schema.mjs';
+const input = process.argv[2];
+if (!input) throw new Error('사용법: npm run import -- "내보낸 파일.json"');
+const data = JSON.parse(await readFile(input, 'utf8'));
+const errors = validate(data);
+if (errors.length) throw new Error(errors.join('\n'));
+await mkdir(new URL('../.local/', import.meta.url), { recursive: true });
+const target = new URL('../data/research.json', import.meta.url);
+await copyFile(target, new URL(`../.local/before-import-${Date.now()}.json`, import.meta.url));
+await writeFile(target, JSON.stringify(data, null, 2) + '\n');
+console.log('내용을 가져왔습니다. npm start로 확인한 뒤 GitHub에 게시하세요. 이전 내용은 .local에 보관했습니다.');

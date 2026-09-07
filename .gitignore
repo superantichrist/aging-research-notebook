@@ -1,0 +1,10 @@
+node_modules/
+_site/
+.local/
+artifacts/
+data/cards.json
+data/reports.json
+*.log
+.env
+.env.*
+!.env.example

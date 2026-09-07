@@ -1,0 +1,1325 @@
+{
+  "meta": {
+    "title": "노화 연구 노트",
+    "description": "인간의 정상 유지와 상태 전이를 이해하고, 노화의 제어점을 찾기 위한 연구 기록.",
+    "updatedAt": "2026-09-07",
+    "repoUrl": "https://github.com/superantichrist/aging-research-notebook",
+    "siteUrl": "https://superantichrist.github.io/aging-research-notebook/"
+  },
+  "columns": [
+    {
+      "id": "understanding",
+      "title": "현재 이해",
+      "color": "#72baa6",
+      "description": "목표, 개념, 근거를 확인한 설명"
+    },
+    {
+      "id": "questions",
+      "title": "열린 질문",
+      "color": "#d8b365",
+      "description": "아직 답이 정해지지 않은 핵심 질문"
+    },
+    {
+      "id": "research",
+      "title": "연구 후보",
+      "color": "#95a6df",
+      "description": "선택과 검증을 기다리는 가능한 접근"
+    },
+    {
+      "id": "resources",
+      "title": "자료 · 자원",
+      "color": "#cf97b8",
+      "description": "논문, 데이터, 도구, 계산 예산"
+    }
+  ],
+  "cards": [
+    {
+      "id": "aim-state-machine",
+      "title": "인간의 제어점을 이해한다",
+      "column": "understanding",
+      "type": "연구 목표",
+      "status": "방향 정리",
+      "evidence": "사용자 목표",
+      "summary": "정상 유지의 원리와 상태 전이를 이해하고, 장기적으로 수명에 영향을 주는 제어 지식을 얻는다.",
+      "tags": [
+        "상태 머신",
+        "제어",
+        "노화",
+        "연구 방향"
+      ],
+      "updatedAt": "2026-09-07",
+      "sections": [
+        {
+          "heading": "현재 목표",
+          "body": "인간을 수많은 분자·세포·조직의 상태가 연결된 동적 시스템으로 본다. 어떤 입력과 내부 연결이 상태를 유지하거나 바꾸는지 설명하는 것이 목표다."
+        },
+        {
+          "heading": "탐색의 순서",
+          "body": "정상 기능을 설명하는 회로와 데이터에서 출발해, 시간이 지남에 따라 무엇이 달라지는지 연결한다. 변이 연구나 특정 모델 구현으로 연구 주제가 확정된 상태는 아니다."
+        },
+        {
+          "heading": "성공의 의미",
+          "body": "예측 정확도의 향상뿐 아니라, 어떤 연결을 바꾸면 어떤 기능이 달라질지 검증 가능한 설명을 얻는 것을 중시한다. 분자 예측에서 인간 수명까지의 연결은 별도로 입증해야 한다."
+        }
+      ],
+      "sources": [],
+      "related": [
+        "normal-dynamics",
+        "question-design",
+        "research-normal-circuit"
+      ]
+    },
+    {
+      "id": "normal-dynamics",
+      "title": "정상은 값과 반응의 규칙이다",
+      "column": "understanding",
+      "type": "개념",
+      "status": "이해 정리",
+      "evidence": "개념 설명",
+      "summary": "정상 측정값이 같아도 자극을 받은 뒤 회복하는 방식은 다를 수 있다.",
+      "tags": [
+        "항상성",
+        "동역학",
+        "회복"
+      ],
+      "updatedAt": "2026-09-07",
+      "sections": [
+        {
+          "heading": "생각 도구",
+          "body": "dx/dt = −(x−1)과 dx/dt = −0.1(x−1)은 모두 x=1에서 정지하지만, 작은 변화 뒤 회복하는 시간은 다르다. 이는 생물학의 실측 결과가 아닌 개념 예시다."
+        },
+        {
+          "heading": "무엇을 관찰할까",
+          "body": "기저 상태와 함께 입력의 크기, 반응 지연, 최대 반응, 회복, 반복 자극 이후의 적응을 구분한다."
+        },
+        {
+          "heading": "지도와 작동 규칙",
+          "body": "세포 지도가 구성 요소를 제공하더라도, 시간에 따른 변화와 개입 결과를 설명하는 모형은 별도로 필요하다."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Human Cell Atlas",
+          "url": "https://www.humancellatlas.org/learn-more/frequently-asked-questions/",
+          "note": "인간 세포의 종류·상태·공간적 관계를 지도화하는 프로젝트"
+        }
+      ],
+      "related": [
+        "aim-state-machine",
+        "feedback-map",
+        "research-normal-circuit"
+      ]
+    },
+    {
+      "id": "physical-learnability",
+      "title": "물리적 결정성과 학습 가능성",
+      "column": "understanding",
+      "type": "개념",
+      "status": "이해 정리",
+      "evidence": "개념과 근거",
+      "summary": "분자 상호작용의 물리적 기반을 인정하면서, 필요한 입출력과 학습 데이터를 명확히 구분한다.",
+      "tags": [
+        "물리",
+        "서로게이트",
+        "학습"
+      ],
+      "updatedAt": "2026-09-07",
+      "sections": [
+        {
+          "heading": "핵심 구분",
+          "body": "결합·반응이 물리 법칙을 따른다는 점과, 현재의 구조 예측 출력만으로 그 값을 계산할 수 있다는 점은 다르다. 주변 환경과 상태가 주어져야 계산 문제가 구체화된다."
+        },
+        {
+          "heading": "학습으로 줄일 수 있는 것",
+          "body": "비싼 계산이나 실험이 제공하는 예제를 학습해 특정 예측을 빠르게 근사하는 접근은 가능하다. DeepPBS는 구조와 실험적 서열 선택성 데이터를 연결한 사례다."
+        },
+        {
+          "heading": "남는 검증",
+          "body": "좋은 근사는 정해진 평가 범위에서 확인해야 한다. 새로운 단백질 가족·조건에 대한 일반화와 예측하지 않는 대상은 따로 표시한다."
+        }
+      ],
+      "sources": [
+        {
+          "title": "DeepPBS · Nature Methods 2024",
+          "url": "https://www.nature.com/articles/s41592-024-02372-w",
+          "note": "복합체 구조에서 DNA 서열 선택성 예측"
+        }
+      ],
+      "related": [
+        "af3-scope",
+        "binding-ladder",
+        "question-universal-model"
+      ]
+    },
+    {
+      "id": "af3-scope",
+      "title": "AlphaFold 3가 실제로 내놓는 것",
+      "column": "understanding",
+      "type": "모델 범위",
+      "status": "이해 정리",
+      "evidence": "근거 확인",
+      "summary": "단백질–DNA 복합체 구조와 그 신뢰도를 예측한다. 신뢰도 점수는 보정된 결합친화도 값이 아니다.",
+      "tags": [
+        "AlphaFold 3",
+        "구조",
+        "친화도"
+      ],
+      "updatedAt": "2026-09-07",
+      "sections": [
+        {
+          "heading": "입력과 출력",
+          "body": "분자 서열·구성 정보를 넣어 복합체의 원자 배치와 구조 신뢰도 출력을 얻는다. ipTM·pLDDT 같은 점수를 Kd나 결합 속도로 바로 해석하지 않는다."
+        },
+        {
+          "heading": "다음에 필요한 모델",
+          "body": "서열별 선호도, 정량적 친화도, 협동 결합, 세포 내 점유율은 각각에 맞는 학습 목표와 검증 데이터가 필요하다."
+        },
+        {
+          "heading": "이미 가능한 연결",
+          "body": "예측된 복합체 구조를 다른 모델에 입력해 서열 선택성을 추정하는 파이프라인은 연구되고 있다."
+        }
+      ],
+      "sources": [
+        {
+          "title": "AlphaFold 3 원논문",
+          "url": "https://www.nature.com/articles/s41586-024-07487-w",
+          "note": "복합체 구조 예측의 범위와 검증"
+        },
+        {
+          "title": "AlphaFold 3 출력 설명",
+          "url": "https://github.com/google-deepmind/alphafold3/blob/main/docs/output.md",
+          "note": "구조·신뢰도 출력의 의미"
+        },
+        {
+          "title": "DeepPBS · Nature Methods 2024",
+          "url": "https://www.nature.com/articles/s41592-024-02372-w",
+          "note": "복합체 구조에서 DNA 서열 선택성 예측"
+        }
+      ],
+      "related": [
+        "binding-ladder",
+        "research-structure-gain",
+        "resource-models"
+      ]
+    },
+    {
+      "id": "binding-ladder",
+      "title": "구조 → 선택성 → 친화도 → 점유 → 조절",
+      "column": "understanding",
+      "type": "개념 구분",
+      "status": "이해 정리",
+      "evidence": "근거와 해석",
+      "summary": "지도의 각 화살표가 어떤 종류의 예측인지 구분해야 개선 여부를 판정할 수 있다.",
+      "tags": [
+        "선택성",
+        "친화도",
+        "점유율",
+        "인과"
+      ],
+      "updatedAt": "2026-09-07",
+      "sections": [
+        {
+          "heading": "각 출력의 뜻",
+          "body": "구조: 어떤 배치로 결합하는가. 선택성: 여러 DNA 서열 중 무엇을 더 선호하는가. 친화도: 주어진 조건에서 얼마나 강하게 결합하는가. 점유: 세포 안에서 실제 얼마나 자주 그 자리를 차지하는가. 조절: 그 결합이 전사에 어떤 효과를 내는가."
+        },
+        {
+          "heading": "단계 사이의 연결",
+          "body": "선택성이 좋아지면 결합 후보를 좁힐 수 있다. 세포 내 점유에는 농도·경쟁·접근성 등 조건이 더 필요하고, 표적 유전자와 조절 효과는 추가 증거가 필요하다."
+        },
+        {
+          "heading": "예측의 한계 표시",
+          "body": "PWM을 절대 Kd로, 구조 신뢰도를 결합 확률로, 결합 위치를 인과적 표적 유전자로 자동 변환하지 않는다."
+        }
+      ],
+      "sources": [
+        {
+          "title": "DeepPBS · Nature Methods 2024",
+          "url": "https://www.nature.com/articles/s41592-024-02372-w",
+          "note": "복합체 구조에서 DNA 서열 선택성 예측"
+        },
+        {
+          "title": "Codebook · Nature 2026",
+          "url": "https://www.nature.com/articles/s41586-026-10798-9",
+          "note": "실험 기반 TF 서열 선택성 지도, 2026-08-05 발표"
+        }
+      ],
+      "related": [
+        "af3-scope",
+        "feedback-map",
+        "research-cross-assay"
+      ]
+    },
+    {
+      "id": "feedback-map",
+      "title": "TF → 유전자 → RNA → 단백질 → TF",
+      "column": "understanding",
+      "type": "지도",
+      "status": "이해 정리",
+      "evidence": "근거와 해석",
+      "summary": "유전자 산물의 대응 관계와, 그 산물이 다른 구성 요소를 조절하는 관계를 분리한다.",
+      "tags": [
+        "전사 인자",
+        "피드백",
+        "조절망"
+      ],
+      "updatedAt": "2026-09-07",
+      "sections": [
+        {
+          "heading": "TF와 RNA의 용어",
+          "body": "Protein과 단백질은 같은 말이다. TF는 통상 전사를 시작하거나 조절하는 단백질을 뜻하며, 이 노트에서는 주로 DNA 서열을 인식하는 TF를 다룬다. RNA도 발현을 조절하지만 보통 조절 RNA로 구분한다. TF를 만드는 mRNA와 번역된 TF 단백질은 구별한다."
+        },
+        {
+          "heading": "고리의 두 형태",
+          "body": "유전자 B가 만드는 단백질 자체가 TF B일 수 있다. 다른 경우 단백질 B가 효소·억제자 등으로 기존 TF A의 활성·위치·분해에 영향을 준다."
+        },
+        {
+          "heading": "정리된 것과 남은 것",
+          "body": "유전자·주요 전사체·단백질의 대응은 널리 주석돼 있다. 모든 동형체와 세포·조건별 조절 연결, 연결의 강도와 시간 의존성까지 완성된 인간 전체 지도는 없다."
+        },
+        {
+          "heading": "연구 단위",
+          "body": "한 세포 상태와 기능을 정한 뒤 해당 고리의 직접 증거, 추론된 연결, 미측정 연결을 표시하는 방식으로 범위를 정할 수 있다."
+        }
+      ],
+      "sources": [
+        {
+          "title": "GENCODE 2025",
+          "url": "https://academic.oup.com/nar/article/53/D1/D966/7905300",
+          "note": "유전자·전사체·단백질 주석의 범위"
+        },
+        {
+          "title": "Codebook · Nature 2026",
+          "url": "https://www.nature.com/articles/s41586-026-10798-9",
+          "note": "실험 기반 TF 서열 선택성 지도, 2026-08-05 발표"
+        },
+        {
+          "title": "인간 TF 카탈로그",
+          "url": "https://humantfs.ccbr.utoronto.ca/download.php",
+          "note": "서열 특이적 DNA 결합 TF와 보조 인자·RNA 결합 단백질의 구분"
+        }
+      ],
+      "related": [
+        "aim-state-machine",
+        "binding-ladder",
+        "question-map-completion",
+        "grn-evidence-status"
+      ]
+    },
+    {
+      "id": "codebook-2026",
+      "title": "Codebook: 알려지지 않은 TF의 인식 서열",
+      "column": "understanding",
+      "type": "논문",
+      "status": "이해 정리",
+      "evidence": "근거 확인",
+      "summary": "2026년 연구가 여러 결합 실험을 통합해 인간 TF 서열 선택성 지도를 확장했다.",
+      "tags": [
+        "Codebook",
+        "Nature 2026",
+        "정상 구조"
+      ],
+      "updatedAt": "2026-09-07",
+      "sections": [
+        {
+          "heading": "연구가 한 일",
+          "body": "잘 알려지지 않은 TF 후보 332개와 대조군 61개를 최대 다섯 종류의 실험으로 조사했다. 후보 중 177개에서 모티프를 얻었고, 기존 자료까지 통합해 선택성이 정리된 인간 TF를 1,421개로 제시했다."
+        },
+        {
+          "heading": "연구의 성격",
+          "body": "이 논문의 중심은 실험·모티프 추정·교차 검증이다. 처음 보는 단백질의 서열을 입력받아 결합 선호도를 생성하는 AlphaFold형 범용 신경망을 만든 논문은 아니다."
+        },
+        {
+          "heading": "배울 수 있는 것",
+          "body": "시험관에서 측정한 선호도가 세포 내 결합 위치에 반영된다는 결과는 분자 수준의 인식 규칙을 학습하는 접근을 뒷받침한다."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Codebook · Nature 2026",
+          "url": "https://www.nature.com/articles/s41586-026-10798-9",
+          "note": "실험 기반 TF 서열 선택성 지도, 2026-08-05 발표"
+        }
+      ],
+      "related": [
+        "question-universal-model",
+        "research-paper-methods",
+        "resource-codebook"
+      ]
+    },
+    {
+      "id": "question-universal-model",
+      "title": "이 실험 데이터를 AlphaFold처럼 학습하면?",
+      "column": "questions",
+      "type": "핵심 질문",
+      "status": "검토 중",
+      "evidence": "미해결 질문",
+      "summary": "알려진 TF의 새 DNA 예측을 넘어, 처음 보는 TF의 DNA 선호도를 예측할 수 있는가?",
+      "tags": [
+        "범용 모델",
+        "일반화",
+        "최신 질문"
+      ],
+      "updatedAt": "2026-09-07",
+      "sections": [
+        {
+          "heading": "검토할 가설",
+          "body": "TF 아미노산 서열과 DNA 서열, 필요하면 구조·변형·실험 조건을 입력으로 삼아 결합 선호도를 학습한다. 정량 친화도를 목표로 할 때는 그에 맞는 라벨이 필요하다."
+        },
+        {
+          "heading": "두 종류의 새 예제",
+          "body": "학습한 TF가 아직 보지 않은 DNA에 결합하는지 예측하는 것과, 학습하지 않은 TF 자체의 선호도를 예측하는 것은 난도가 다르다."
+        },
+        {
+          "heading": "현재 위치",
+          "body": "rCLAMPS와 DeepPBS 같은 선행 연구가 존재한다. 범용 모델이라는 발상 자체의 신규성을 주장하기보다, 일반화가 실패하는 범위와 개선 가능한 데이터를 확인한다."
+        }
+      ],
+      "sources": [
+        {
+          "title": "rCLAMPS · Genome Research 2022",
+          "url": "https://genome.cshlp.org/content/32/9/1776",
+          "note": "TF 가족 내 아미노산–DNA 인식 규칙 학습"
+        },
+        {
+          "title": "DeepPBS · Nature Methods 2024",
+          "url": "https://www.nature.com/articles/s41592-024-02372-w",
+          "note": "복합체 구조에서 DNA 서열 선택성 예측"
+        },
+        {
+          "title": "Codebook · Nature 2026",
+          "url": "https://www.nature.com/articles/s41586-026-10798-9",
+          "note": "실험 기반 TF 서열 선택성 지도, 2026-08-05 발표"
+        }
+      ],
+      "related": [
+        "codebook-2026",
+        "research-sequence-benchmark",
+        "research-structure-gain"
+      ]
+    },
+    {
+      "id": "question-design",
+      "title": "왜 이런 회로 구조가 유지되는가?",
+      "column": "questions",
+      "type": "핵심 질문",
+      "status": "검토 중",
+      "evidence": "미해결 질문",
+      "summary": "정상 유지 기능을 설명하는 이유와 실제 진화 역사를 구분해 조사한다.",
+      "tags": [
+        "회로 구조",
+        "진화",
+        "기능"
+      ],
+      "updatedAt": "2026-09-07",
+      "sections": [
+        {
+          "heading": "기능적 질문",
+          "body": "이 연결이 입력 변화·잡음·제약 아래 어떤 기능을 가능하게 하는가? 연결을 제거하거나 강도를 바꾼 모형이 관찰과 어떻게 달라지는가?"
+        },
+        {
+          "heading": "진화적 질문",
+          "body": "성장·번식·방어·장기 유지 사이의 비용, 계통적 제약과 환경 이력을 함께 고려할 수 있다. 유용한 기능을 보인다는 사실만으로 실제 진화 이유가 입증되지는 않는다."
+        },
+        {
+          "heading": "다음에 필요한 것",
+          "body": "탐색할 정상 기능과 설명하려는 시간 범위를 먼저 고른다. 현재 특정 회로를 사용자가 선택한 것은 아니다."
+        }
+      ],
+      "sources": [],
+      "related": [
+        "aim-state-machine",
+        "normal-dynamics",
+        "research-normal-circuit"
+      ]
+    },
+    {
+      "id": "question-map-completion",
+      "title": "‘지도를 완성했다’는 기준은 무엇인가?",
+      "column": "questions",
+      "type": "평가 질문",
+      "status": "검토 중",
+      "evidence": "미해결 질문",
+      "summary": "관계 목록, 세포별 작동 지도, 개입 반응 모형은 서로 다른 완성 기준을 갖는다.",
+      "tags": [
+        "정답 지도",
+        "범위",
+        "증거"
+      ],
+      "updatedAt": "2026-09-07",
+      "sections": [
+        {
+          "heading": "범위를 정의하기",
+          "body": "어떤 세포·조건·시간 범위의 지도인지 먼저 적는다. TF–DNA 결합 후보와 유전자 발현을 바꾸는 연결을 분리한다."
+        },
+        {
+          "heading": "제안하는 증거 표기",
+          "body": "직접 결합 실험, 세포 내 결합 관찰, 발현 상관, 개입 후 변화, 모형의 추론을 별도 표시한다."
+        },
+        {
+          "heading": "노화 목표와 연결",
+          "body": "젊은 상태와 늙은 상태의 차이를 기술하는 것에 더해, 정상 유지가 무너지는 조건과 회복 가능한 개입을 예측하는지가 장기 평가 질문이다."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Codebook · Nature 2026",
+          "url": "https://www.nature.com/articles/s41586-026-10798-9",
+          "note": "실험 기반 TF 서열 선택성 지도, 2026-08-05 발표"
+        }
+      ],
+      "related": [
+        "feedback-map",
+        "binding-ladder",
+        "research-normal-circuit"
+      ]
+    },
+    {
+      "id": "question-contribution",
+      "title": "작은 자원으로 특별히 기여할 수 있는가?",
+      "column": "questions",
+      "type": "연구 전략",
+      "status": "검토 중",
+      "evidence": "미해결 질문",
+      "summary": "학습 모델을 붙인다는 아이디어를 실제로 검증 가능한 미해결 문제로 좁혀야 한다.",
+      "tags": [
+        "기여",
+        "독창성",
+        "자원"
+      ],
+      "updatedAt": "2026-09-07",
+      "sections": [
+        {
+          "heading": "먼저 확인할 것",
+          "body": "기존 방법의 재현 가능한 실패, 사용할 수 있는 독립 평가 데이터, 단순 기준선 대비 개선 여지를 확인한다."
+        },
+        {
+          "heading": "가능한 기여 형태",
+          "body": "범위를 한정한 일반화 개선, 실험 간 편향 교정, 실패 원인의 설명, 필요한 추가 측정의 선택 등이 후보가 될 수 있다."
+        },
+        {
+          "heading": "아직 확정하지 않은 것",
+          "body": "논문 신규성, GPU 사용량, 실험 협력 가능성은 검토 전이다. 현재 카드의 연구 후보는 사용자가 선택하거나 실행을 승인한 프로젝트 목록이 아니다."
+        }
+      ],
+      "sources": [],
+      "related": [
+        "research-sequence-benchmark",
+        "research-cross-assay",
+        "resource-compute"
+      ]
+    },
+    {
+      "id": "research-paper-methods",
+      "title": "Codebook의 실험과 계산 단계를 분해하기",
+      "column": "research",
+      "type": "논문 분석",
+      "status": "연구 후보",
+      "evidence": "방법 제안",
+      "summary": "무엇을 측정했고 무엇을 학습·추정했는지 분리해 후속 모델의 학습 문제를 정한다.",
+      "tags": [
+        "논문 읽기",
+        "PWM",
+        "MARADONER"
+      ],
+      "updatedAt": "2026-09-07",
+      "sections": [
+        {
+          "heading": "정리할 흐름",
+          "body": "결합 실험 → TF별 모티프 추정·선택 → 다른 실험의 결합 위치 평가 → 발현과의 관계 분석 순으로 읽는다."
+        },
+        {
+          "heading": "계산 모델을 쓴 부분",
+          "body": "논문 후반의 MARADONER는 알려진 모티프 점수와 발현 자료에서 모티프 활성을 추론하는 통계 모형이다. 단백질 서열에서 DNA 선호도를 생성하는 범용 인식 모델과 구분한다."
+        },
+        {
+          "heading": "산출물 후보",
+          "body": "각 단계의 입력·출력·라벨·평가·코드를 한 표로 정리한다. 논문 전체를 재현해야만 다음 연구가 가능한 것은 아니다."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Codebook · Nature 2026",
+          "url": "https://www.nature.com/articles/s41586-026-10798-9",
+          "note": "실험 기반 TF 서열 선택성 지도, 2026-08-05 발표"
+        },
+        {
+          "title": "MARADONER 공식 코드",
+          "url": "https://github.com/autosome-ru/MARADONER",
+          "note": "모티프 점수와 발현 데이터로 모티프 활성을 추론"
+        }
+      ],
+      "related": [
+        "codebook-2026",
+        "question-universal-model",
+        "resource-codebook"
+      ]
+    },
+    {
+      "id": "research-sequence-benchmark",
+      "title": "처음 보는 TF를 위한 예측 평가",
+      "column": "research",
+      "type": "계산 실험",
+      "status": "연구 후보",
+      "evidence": "방법 제안",
+      "summary": "단백질 표현과 DNA 서열로 결합 선호도를 예측하는 작은 기준선을 먼저 구성한다.",
+      "tags": [
+        "전이학습",
+        "평가",
+        "TF 가족"
+      ],
+      "updatedAt": "2026-09-07",
+      "sections": [
+        {
+          "heading": "비교할 방법",
+          "body": "최근접 TF의 모티프 전이, 서열 기반 작은 모델, 구조 정보를 포함한 모델을 같은 데이터 분할에서 비교한다."
+        },
+        {
+          "heading": "평가에서 지킬 구분",
+          "body": "비슷한 TF나 동일 실험의 반복이 학습·평가에 섞이는지 확인한다. TF를 통째로 제외하는 평가와 가족 단위 제외 평가를 분리한다."
+        },
+        {
+          "heading": "주요 제약",
+          "body": "원시 DNA 서열 예제가 많아도 독립 TF와 인식 방식의 다양성은 별개다. 측정되지 않은 조합을 자동으로 비결합 정답으로 취급하지 않는다."
+        },
+        {
+          "heading": "판정 기준",
+          "body": "새 TF의 선호도 순위·모티프를 기존 기준선보다 더 잘 예측하는지 확인한다. 결과를 인간 전체 조절망의 완성으로 확대 해석하지 않는다."
+        }
+      ],
+      "sources": [
+        {
+          "title": "rCLAMPS · Genome Research 2022",
+          "url": "https://genome.cshlp.org/content/32/9/1776",
+          "note": "TF 가족 내 아미노산–DNA 인식 규칙 학습"
+        },
+        {
+          "title": "DeepPBS · Nature Methods 2024",
+          "url": "https://www.nature.com/articles/s41592-024-02372-w",
+          "note": "복합체 구조에서 DNA 서열 선택성 예측"
+        }
+      ],
+      "related": [
+        "question-universal-model",
+        "research-structure-gain",
+        "question-contribution"
+      ]
+    },
+    {
+      "id": "research-structure-gain",
+      "title": "구조 정보가 정확히 어디서 도움이 되는가?",
+      "column": "research",
+      "type": "계산 실험",
+      "status": "연구 후보",
+      "evidence": "방법 제안",
+      "summary": "동일한 예제에서 서열만 쓴 모델과 구조를 추가한 모델의 차이를 측정한다.",
+      "tags": [
+        "구조",
+        "DeepPBS",
+        "실패 분석"
+      ],
+      "updatedAt": "2026-09-07",
+      "sections": [
+        {
+          "heading": "작은 범위의 시작",
+          "body": "복합체 구조와 실험적 선호도가 함께 있는 공개 예제를 먼저 사용한다. 필요하면 일부 예제에만 구조 예측을 수행한다."
+        },
+        {
+          "heading": "분리할 오차",
+          "body": "복합체 배치가 틀린 경우와, 배치는 그럴듯하지만 서열 선호도가 틀린 경우를 나눈다."
+        },
+        {
+          "heading": "연구 질문",
+          "body": "구조를 쓰면 개선되는 TF 유형은 무엇인지, 구조 신뢰도나 접촉 특징이 실패를 예고하는지 검증한다. 이 가설의 신규성은 확인되지 않았다."
+        }
+      ],
+      "sources": [
+        {
+          "title": "DeepPBS · Nature Methods 2024",
+          "url": "https://www.nature.com/articles/s41592-024-02372-w",
+          "note": "복합체 구조에서 DNA 서열 선택성 예측"
+        },
+        {
+          "title": "DeepPBS 공식 코드",
+          "url": "https://github.com/timkartar/DeepPBS",
+          "note": "전처리·사전학습 모델·실행 안내"
+        },
+        {
+          "title": "TF 조합과 DNA 인식 · Nature 2025",
+          "url": "https://www.nature.com/articles/s41586-025-08844-z",
+          "note": "CAP-SELEX로 TF 쌍의 협동 결합과 복합 모티프 조사"
+        }
+      ],
+      "related": [
+        "af3-scope",
+        "research-sequence-benchmark",
+        "resource-models"
+      ]
+    },
+    {
+      "id": "research-cooperative-binding",
+      "title": "TF 조합의 인식 규칙",
+      "column": "research",
+      "type": "계산 실험",
+      "status": "연구 후보",
+      "evidence": "방법 제안",
+      "summary": "TF 두 개가 함께 있을 때 새로 나타나는 DNA 선호도와 간격·방향을 조사한다.",
+      "tags": [
+        "협동 결합",
+        "CAP-SELEX",
+        "복합 모티프"
+      ],
+      "updatedAt": "2026-09-07",
+      "sections": [
+        {
+          "heading": "알려진 근거",
+          "body": "2025년 CAP-SELEX 연구는 58,754개 TF 쌍을 조사해 2,198개 상호작용 쌍과 1,131개 복합 모티프를 보고했다. 일부 조합은 개별 TF의 모티프를 단순히 이어 붙인 것으로 설명되지 않는다."
+        },
+        {
+          "heading": "계산 후보",
+          "body": "개별 모티프 기준선에 TF 조합·DNA 간격·방향·접촉 정보를 순서대로 추가한다."
+        },
+        {
+          "heading": "검증 범위",
+          "body": "보지 않은 TF 쌍에서 성능을 평가한다. 세포 안의 작동 여부는 별도 데이터와 연결해야 하며, 기존 연구가 이미 진행하는 방향이다."
+        }
+      ],
+      "sources": [
+        {
+          "title": "TF 조합과 DNA 인식 · Nature 2025",
+          "url": "https://www.nature.com/articles/s41586-025-08844-z",
+          "note": "CAP-SELEX로 TF 쌍의 협동 결합과 복합 모티프 조사"
+        }
+      ],
+      "related": [
+        "research-structure-gain",
+        "binding-ladder",
+        "question-contribution"
+      ]
+    },
+    {
+      "id": "research-cross-assay",
+      "title": "시험관 선호도와 세포 결합의 차이",
+      "column": "research",
+      "type": "계산 실험",
+      "status": "연구 후보",
+      "evidence": "방법 제안",
+      "summary": "실험별 측정값을 무조건 합치지 않고, 공통 인식 규칙과 조건 효과를 분리한다.",
+      "tags": [
+        "시험관",
+        "세포",
+        "조건"
+      ],
+      "updatedAt": "2026-09-07",
+      "sections": [
+        {
+          "heading": "비교의 단위",
+          "body": "동일한 TF에 대해 서로 다른 실험에서 측정한 선호도와 결합 위치를 비교한다."
+        },
+        {
+          "heading": "학습 후보",
+          "body": "공통적인 서열 인식 부분과 실험·조건별 교정 부분을 나누는 모델을 평가한다. 세포의 접근성·발현 정보를 추가할 때는 그 정보가 평가 정답에서 새어 들어오지 않는지 확인한다."
+        },
+        {
+          "heading": "기대할 수 있는 결과",
+          "body": "어떤 TF에서 분자 선호도만으로 충분한지, 어떤 조건에서 추가 정보가 필요한지 설명하는 결과가 후보가 된다."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Codebook · Nature 2026",
+          "url": "https://www.nature.com/articles/s41586-026-10798-9",
+          "note": "실험 기반 TF 서열 선택성 지도, 2026-08-05 발표"
+        }
+      ],
+      "related": [
+        "binding-ladder",
+        "research-sequence-benchmark",
+        "question-contribution"
+      ]
+    },
+    {
+      "id": "research-normal-circuit",
+      "title": "정상 유지 회로를 데이터로 구분하기",
+      "column": "research",
+      "type": "시스템 연구",
+      "status": "연구 후보",
+      "evidence": "방법 제안",
+      "summary": "한 기능의 정상 반응을 설명하는 여러 회로 모형을 공개 시간경과·개입 데이터로 비교한다.",
+      "tags": [
+        "항상성",
+        "시간경과",
+        "시스템 식별",
+        "연구 방향"
+      ],
+      "updatedAt": "2026-09-07",
+      "sections": [
+        {
+          "heading": "설정할 문제",
+          "body": "무엇을 유지하는 회로인지, 어떤 입력을 받는지, 어떤 출력이 측정되는지 정한다. 면역·대사·단백질 항상성은 가능한 탐색 범위이며 선택은 미정이다."
+        },
+        {
+          "heading": "비교할 설명",
+          "body": "같은 기저 상태를 설명하는 여러 모형이 자극 뒤 다른 반응을 예측하는지 살펴본다."
+        },
+        {
+          "heading": "제어점과 연결",
+          "body": "어떤 연결의 불확실성이 개입 우선순위를 바꾸는지 분석하면 추가로 무엇을 측정해야 하는지 제안할 수 있다. 이는 연구 방법 제안이며 확인된 노화 기전이 아니다."
+        }
+      ],
+      "sources": [],
+      "related": [
+        "aim-state-machine",
+        "normal-dynamics",
+        "question-design"
+      ]
+    },
+    {
+      "id": "resource-codebook",
+      "title": "Codebook 자료를 학습 문제로 바꾸는 준비",
+      "column": "resources",
+      "type": "데이터",
+      "status": "검토 중",
+      "evidence": "근거와 작업 후보",
+      "summary": "원시 실험·모티프·단백질 구성·실험 조건을 연결해 쓸 수 있는 예제의 범위를 확인한다.",
+      "tags": [
+        "데이터",
+        "출처",
+        "학습 라벨"
+      ],
+      "updatedAt": "2026-09-07",
+      "sections": [
+        {
+          "heading": "논문에서 찾을 것",
+          "body": "데이터·코드 가용성 항목, 보충 표의 단백질 구성과 실험 종류, 대표 모티프 자료를 함께 확인한다."
+        },
+        {
+          "heading": "반드시 기록할 필드",
+          "body": "TF 이름과 서열, 전체 길이 또는 결합 도메인 여부, DNA 서열, 측정 방식, 조건, 실험 반복, 원자료 식별자, 라벨의 단위와 정규화 방식을 기록한다."
+        },
+        {
+          "heading": "준비 상태",
+          "body": "현재 자료 다운로드·정제·학습은 실행하지 않았다. 파일의 존재와 이용 조건을 확인한 뒤 범위를 정할 수 있다."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Codebook · Nature 2026",
+          "url": "https://www.nature.com/articles/s41586-026-10798-9",
+          "note": "실험 기반 TF 서열 선택성 지도, 2026-08-05 발표"
+        }
+      ],
+      "related": [
+        "codebook-2026",
+        "research-paper-methods",
+        "research-sequence-benchmark"
+      ]
+    },
+    {
+      "id": "resource-models",
+      "title": "모델마다 맡길 예측을 구분한다",
+      "column": "resources",
+      "type": "도구 지도",
+      "status": "이해 정리",
+      "evidence": "근거 확인",
+      "summary": "DeepPBS·rCLAMPS·BioEmu·Boltz는 서로 다른 문제를 다룬다.",
+      "tags": [
+        "모델 선택",
+        "범위",
+        "오픈소스"
+      ],
+      "updatedAt": "2026-09-07",
+      "sections": [
+        {
+          "heading": "서열 선택성",
+          "body": "DeepPBS는 복합체 구조에서 DNA 선호도를 추정한다. rCLAMPS는 TF 가족 내 아미노산과 염기 선호도의 관계를 학습한다."
+        },
+        {
+          "heading": "다른 역할",
+          "body": "BioEmu의 구조 앙상블 생성은 TF–DNA의 정량 친화도를 그대로 제공하는 기능이 아니다. Boltz의 친화도 모듈은 공식 문서상 소분자–단백질용이며 DNA–단백질 친화도 도구로 취급하지 않는다."
+        },
+        {
+          "heading": "실행 전 확인",
+          "body": "사용할 버전·입출력·라이선스·메모리 요구·평가 범위를 확인한다. 이 노트에서 모델 설치나 GPU 대여를 자동 실행하지 않는다."
+        }
+      ],
+      "sources": [
+        {
+          "title": "DeepPBS · Nature Methods 2024",
+          "url": "https://www.nature.com/articles/s41592-024-02372-w",
+          "note": "복합체 구조에서 DNA 서열 선택성 예측"
+        },
+        {
+          "title": "rCLAMPS · Genome Research 2022",
+          "url": "https://genome.cshlp.org/content/32/9/1776",
+          "note": "TF 가족 내 아미노산–DNA 인식 규칙 학습"
+        },
+        {
+          "title": "BioEmu 공식 코드",
+          "url": "https://github.com/microsoft/bioemu",
+          "note": "단백질 구조 앙상블 생성 및 실행 조건"
+        },
+        {
+          "title": "Boltz 공식 예측 안내",
+          "url": "https://github.com/jwohlwend/boltz/blob/main/docs/prediction.md",
+          "note": "구조 예측과 소분자–단백질 친화도 모듈 범위"
+        }
+      ],
+      "related": [
+        "af3-scope",
+        "research-structure-gain",
+        "resource-compute"
+      ]
+    },
+    {
+      "id": "resource-compute",
+      "title": "2080 Ti와 클라우드의 역할",
+      "column": "resources",
+      "type": "계산 자원",
+      "status": "예산 검토",
+      "evidence": "사용자 정보와 가격 확인",
+      "summary": "로컬에서 데이터 분석·작은 모델을 시작하고, 무거운 추론은 필요할 때만 클라우드로 분리하는 구상이다.",
+      "tags": [
+        "RTX 2080 Ti",
+        "클라우드",
+        "예산"
+      ],
+      "updatedAt": "2026-09-07",
+      "sections": [
+        {
+          "heading": "현재 장비 정보",
+          "body": "사용자가 설명한 RTX 2080 Ti급 장비를 기준으로 논의했다. 장비·실행 환경·실제 VRAM 사용량은 확인하지 않았다. 특정 최신 모델의 11GB 실행 가능 여부는 짧은 실행으로 측정해야 한다."
+        },
+        {
+          "heading": "가격 참고",
+          "body": "2026-09-07 Runpod Pods 표시 요금: RTX 4090 24GB $0.74/시간, A40 48GB $0.49/시간, A100 80GB $1.59/시간. 공급·지역·상품에 따라 달라지므로 사용 시 재확인한다. 동일 시간의 처리량은 GPU별로 다르다."
+        },
+        {
+          "heading": "계산 실험의 예산 후보",
+          "body": "앞서 제안한 첫 실험 상한은 5–15만원이며, 기존 모델 추론의 작은 표본과 후속 작은 모델 평가를 가정한 계획 범위다. 검증된 총비용이나 구매 승인이 아니다. 저장공간·세금 등은 별도다."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Runpod 공식 가격표",
+          "url": "https://www.runpod.io/pricing",
+          "note": "2026-09-07 확인한 Pods 표시 가격; 사용 시 재확인"
+        }
+      ],
+      "related": [
+        "question-contribution",
+        "resource-models",
+        "research-sequence-benchmark"
+      ]
+    },
+    {
+      "id": "resource-evidence-rules",
+      "title": "사실·추론·연구 후보를 함께 기록한다",
+      "column": "resources",
+      "type": "노트 운영",
+      "status": "운영 원칙",
+      "evidence": "작업 원칙",
+      "summary": "새 자료가 들어와도 목표와 미해결 질문이 묻히지 않도록 근거와 상태를 분리한다.",
+      "tags": [
+        "연구 노트",
+        "근거",
+        "변경 이력"
+      ],
+      "updatedAt": "2026-09-07",
+      "sections": [
+        {
+          "heading": "사실 카드",
+          "body": "예측 대상과 연구 범위를 명시하고 원논문·공식 코드로 연결한다. 발표일과 마지막 확인일을 구분한다."
+        },
+        {
+          "heading": "질문과 후보 카드",
+          "body": "답이 확인되지 않은 질문, 설명을 위한 해석, 아직 선택하지 않은 연구 방법은 각각 표시한다."
+        },
+        {
+          "heading": "업데이트 방식",
+          "body": "새 근거가 이전 설명을 바꾸면 변경 이유와 관련 카드를 남긴다. 대화 내용을 실험 결과나 사용자 확정 결정으로 자동 승격하지 않는다."
+        }
+      ],
+      "sources": [],
+      "related": [
+        "aim-state-machine",
+        "question-contribution",
+        "codebook-2026"
+      ]
+    },
+    {
+      "id": "alphagenome-scope",
+      "title": "AlphaGenome는 어떤 조절 정보를 예측하는가?",
+      "column": "understanding",
+      "type": "모델 범위",
+      "status": "이해 정리",
+      "evidence": "근거 확인",
+      "summary": "약 1Mb DNA에서 11종의 분자 측정 출력을 예측한다. 세포 상태를 시간에 따라 전개하는 모형과는 목표가 다르다.",
+      "tags": [
+        "AlphaGenome",
+        "유전자 조절",
+        "연구 방향"
+      ],
+      "updatedAt": "2026-09-07",
+      "sections": [
+        {
+          "heading": "입력과 출력",
+          "body": "AlphaGenome는 약 100만 염기쌍의 DNA 서열과 종 정보를 입력받아 발현·전사 개시·염색질 접근성·TF 결합·스플라이싱·염색질 접촉 등 11종의 분자 측정 출력을 예측한다. 학습된 여러 세포·조직 맥락의 트랙을 제공한다."
+        },
+        {
+          "heading": "현재 목표와의 관계",
+          "body": "DNA에 담긴 조절 정보를 예측하는 도구이므로 정상 조절 지도를 이해하는 데 활용할 수 있다. 야생형 서열의 측정 트랙도 예측하며, 변이에만 사용할 필요는 없다."
+        },
+        {
+          "heading": "추가로 필요한 연결",
+          "body": "현재 세포의 분자 상태와 개입을 받아 다음 시점의 상태를 반복 생성하는 전개 모형은 아니다. 모델의 트랙 예측을 실제 시간경과·개입 반응으로 연결하려면 별도의 모델링과 검증이 필요하다."
+        }
+      ],
+      "sources": [
+        {
+          "title": "AlphaGenome · Nature 2026",
+          "url": "https://www.nature.com/articles/s41586-025-10014-0",
+          "note": "1Mb 입력과 11종 출력, 기능적 유전체 트랙·변이 효과 예측"
+        }
+      ],
+      "related": [
+        "aim-state-machine",
+        "af3-scope",
+        "binding-ladder",
+        "virtual-cell-gap"
+      ]
+    },
+    {
+      "id": "virtual-cell-gap",
+      "title": "분자 예측에서 버추얼셀까지의 간극",
+      "column": "questions",
+      "type": "핵심 질문",
+      "status": "검토 중",
+      "evidence": "근거와 미해결 질문",
+      "summary": "구조·상태 분포·반응 속도·세포 동역학·조직 상호작용을 연결해야 인간의 상태 전이를 설명할 수 있다.",
+      "tags": [
+        "버추얼셀",
+        "다중 규모",
+        "동역학",
+        "연구 방향"
+      ],
+      "updatedAt": "2026-09-07",
+      "sections": [
+        {
+          "heading": "연결해야 할 예측",
+          "body": "복합체 구조에서 여러 상태의 분포, 상태 간 이동과 반응 속도, 세포의 양·위치·피드백, 여러 세포와 조직의 상호작용으로 이어지는 연결을 검증해야 한다. 어느 단계도 반드시 모든 원자의 움직임을 끝까지 계산해야 한다는 뜻은 아니다."
+        },
+        {
+          "heading": "이미 이루어진 전진",
+          "body": "2026년 Cell 연구는 유전적으로 단순화한 세균 JCVI-syn3A의 성장·분열을 공간과 시간 안에서 모사했다. 반응·확산, 염색체 운동, 세포 형태를 연결한 기전 모형이며, 격자와 거친 분자 표현을 사용한다."
+        },
+        {
+          "heading": "그 결과가 말하지 않는 것",
+          "body": "이 최소 세균 모형을 인간 세포나 인간 전체의 완성된 시뮬레이터로 해석하지 않는다. 선택한 표현·반응·매개변수와 실험적 제약 아래의 결과다."
+        },
+        {
+          "heading": "현재 열린 질문",
+          "body": "우리의 목표에 필요한 가장 작은 상태 표현과 시간 범위는 무엇이며, 어떤 세부 과정은 학습한 근사 모형으로 대체할 수 있을까? 먼저 정상 유지 기능 하나에서 판단할 수 있다."
+        }
+      ],
+      "sources": [
+        {
+          "title": "최소 세포의 4D 모형 · Cell 2026",
+          "url": "https://doi.org/10.1016/j.cell.2026.02.009",
+          "note": "Bringing the genetically minimal cell to life on a computer in 4D"
+        },
+        {
+          "title": "BioEmu 공식 코드",
+          "url": "https://github.com/microsoft/bioemu",
+          "note": "구조 앙상블 예측의 범위와 실행 안내"
+        }
+      ],
+      "related": [
+        "aim-state-machine",
+        "physical-learnability",
+        "normal-dynamics",
+        "alphagenome-scope",
+        "research-normal-circuit"
+      ]
+    },
+    {
+      "id": "grn-evidence-status",
+      "title": "피드백 지도는 실제로 어디까지 규명됐나?",
+      "column": "understanding",
+      "type": "지도 현황",
+      "status": "이해 정리",
+      "evidence": "근거 확인",
+      "summary": "세포별 조절망 추론과 국소 회로 재구성은 가능하다. 모든 연결이 검증된 인간 전체 피드백 지도는 없다.",
+      "tags": [
+        "조절망",
+        "피드백",
+        "SCENIC+",
+        "RENGE"
+      ],
+      "updatedAt": "2026-09-07",
+      "sections": [
+        {
+          "heading": "세포별 후보 연결",
+          "body": "SCENIC+는 단일세포 발현·염색질 접근성·TF 모티프를 통합해 TF → 조절 DNA → 표적 유전자 관계를 추론한다. 유용한 후보 지도이지만, 억제 관계의 정확도와 개입 후 발현 예측에는 한계가 보고됐다."
+        },
+        {
+          "heading": "시간과 개입을 이용한 국소 재구성",
+          "body": "RENGE는 유전자 제거 후 시간별 단일세포 RNA 데이터를 사용해 직접·간접 효과를 구분하는 조절망을 추론한다. 인간 유도만능줄기세포에서 문헌·데이터베이스와 일치하는 다능성 조절망을 얻었다. 이는 정상 기능을 유지하는 국소 회로를 재구성하는 접근이다."
+        },
+        {
+          "heading": "닫힌 고리의 표현과 검증",
+          "body": "피드백 고리는 알려져 있지만, 일부 인과 추론 방법의 비순환 가정은 고리를 표현하지 못한다. CausalBench는 이 한계와 완전한 정답 조절망의 부재를 명시한다. 고리를 허용하는 모형도 각 연결의 검증은 별도로 필요하다."
+        },
+        {
+          "heading": "완성도를 숫자로 말하기 어려운 이유",
+          "body": "세포·조건별 실제 연결의 전체 수와 완전한 정답 지도가 알려져 있지 않다. 따라서 인간 전체의 몇 퍼센트를 규명했다는 단일 비율을 제시하지 않고, 범위와 증거 종류를 표시한다."
+        }
+      ],
+      "sources": [
+        {
+          "title": "SCENIC+ · Nature Methods 2023",
+          "url": "https://www.nature.com/articles/s41592-023-01938-4",
+          "note": "단일세포 다중오믹스에서 조절 DNA와 유전자 연결 추론"
+        },
+        {
+          "title": "RENGE · Communications Biology 2023",
+          "url": "https://www.nature.com/articles/s42003-023-05594-4",
+          "note": "유전자 제거·시간별 단일세포 RNA로 조절망 재구성"
+        },
+        {
+          "title": "CausalBench · Communications Biology 2025",
+          "url": "https://www.nature.com/articles/s42003-025-07764-y",
+          "note": "조절망 평가, 정답 지도 부재와 피드백 표현의 한계"
+        }
+      ],
+      "related": [
+        "feedback-map",
+        "question-map-completion",
+        "normal-dynamics",
+        "research-normal-circuit"
+      ]
+    }
+  ],
+  "reports": [
+    {
+      "id": "weekly-2026-08-17",
+      "title": "2026-08-17 노화·재생의학 주간 브리프",
+      "date": "2026-08-17",
+      "period": "2026년 8월 10일~8월 17일 공개분",
+      "summary": "미토콘드리아–리소좀, 인간 microglia, DunedinPACE, 난소 3D 지도와 virtual aging cell을 다룬 기존 브리프.",
+      "body": "## 노화·재생의학 주간 브리프\n\n> 기존 AI 리포트의 보관본입니다. 개별 주장은 재검증 전이며, 원문에 남은 출처 링크가 없어 별도 확인이 필요합니다.\n\n**대상 기간: 2026년 8월 10일~8월 17일 공개분**\n\n이번 주에는 인간에게 곧 적용될 “회춘 치료” 데이터보다는, **미토콘드리아 스트레스가 왜 수명을 늘릴 수 있는지**, **인간 뇌의 microglia가 노화·알츠하이머에서 어떤 상태로 바뀌는지**, 그리고 **epigenetic clock을 실제 임상적 척도로 만드는 작업**이 읽을 가치가 컸습니다. 제 우선순위는 **① mitochondria→lysosome longevity 회로, ② 인간 microglia atlas, ③ DunedinPACE 표준화**입니다.\n\n---\n\n## 1. 미토콘드리아를 약간 망가뜨리면 왜 수명이 늘어나는가: 답이 lysosome 쪽에서 나왔다\n### ★ 이번 주 1순위\n\n**Yang et al., Science Advances, 2026년 8월 14일**  \n*Mitochondrial stress activates ELT-2-dependent lysosomal proteostasis to extend lifespan in C. elegans*\n\n오래된 노화 연구의 역설 중 하나가 있습니다.\n\n**미토콘드리아 기능 저하는 노화의 hallmark인데, 미토콘드리아를 약하게 억제하면 오히려 수명이 늘어나는 경우가 있다.**\n\n특히 *C. elegans*, 즉 예쁜꼬마선충에서는 전자전달계를 적당히 교란하면 lifespan이 증가합니다. 이를 흔히 **mitohormesis**라고 부릅니다. 작은 미토콘드리아 스트레스가 더 강한 방어 프로그램을 켜 결국 이득을 낸다는 개념입니다.\n\n이번 논문은 그 “방어 프로그램”의 중요한 실행부를 찾았습니다.  \n\n### 무슨 일이 일어나나\n\n미토콘드리아 호흡계에 **mild stress**를 가하면 장세포에서 **ELT-2**라는 transcription factor, 즉 전사조절 단백질의 활성이 유지됩니다.\n\nELT-2가 켜지면 여러 **lysosomal protease**, 즉 리소좀에서 단백질을 분해하는 효소들의 발현이 증가합니다.\n\n흐름을 단순화하면:\n\n**mild mitochondrial dysfunction  \n→ ELT-2 활성 유지  \n→ lysosome 분해 능력 ↑  \n→ 손상·응집 단백질 제거 ↑  \n→ proteostasis 개선  \n→ lifespan 연장**\n\n입니다. 연구진은 polyQ 같은 독성 단백질 응집체 제거도 향상된다고 보고했고, 이 ELT-2–lysosome 축을 방해하면 mitochondrial stress의 수명 연장 효과도 사라졌습니다.  \n\n### 특히 중요한 점\n\n기존에는 이런 현상을 주로 **UPRmt**, mitochondrial unfolded protein response로 설명했습니다.\n\nUPRmt는 미토콘드리아 안에서 단백질 접힘 문제가 생겼을 때 핵으로 신호를 보내 방어 유전자를 켜는 반응입니다.\n\n그런데 이번 결과는 적어도 이 모델에서는 **고전적인 UPRmt와 구분되는 mitochondria→lysosome 회로**가 수명 연장의 핵심 실행자로 작용할 수 있다는 것입니다.  \n\n### 왜 중요한가\n\n이건 상당히 근본적인 질문과 연결됩니다.\n\n우리는 흔히 노화 치료를:\n\n> “노화한 미토콘드리아를 젊은 미토콘드리아처럼 만들어야 한다”\n\n고 생각합니다.\n\n그런데 일부 longevity intervention은 반대일 수 있습니다.\n\n> **미토콘드리아를 완벽하게 고치는 것이 아니라 적당한 스트레스를 줘서 세포 전체의 청소 시스템을 강화한다.**\n\n즉 lifespan benefit의 직접 원인이 mitochondrial ATP 증가가 아니라 **proteostasis network의 재편성**일 수도 있습니다.\n\n### 근거 수준\n**★★★☆☆**\n\n유전학적 조작과 lifespan이라는 강한 phenotype이 있지만 **C. elegans**입니다. 포유류에서도 같은 ELT-2 회로가 그대로 존재한다고 볼 수 없습니다.\n\n### 과장 가능성\n**중간~높음**\n\n“미토콘드리아를 망가뜨리면 오래 산다”는 결론은 틀립니다.\n\ndose-response가 핵심입니다.\n\n**너무 적은 stress → 아무 효과 없음  \n적당한 stress → hormesis  \n너무 많은 stress → 질병/사망**\n\n일 가능성이 큽니다.\n\n### 투자·연구 아이디어\n\n여기서 저는 **ELT-2 자체보다 mammalian orthologous program을 찾는 것**이 훨씬 흥미롭다고 봅니다.\n\n좋은 연구 질문은:\n\n**어떤 mammalian TF가 mitochondrial perturbation을 lysosomal proteostasis로 연결하는가?**\n\n입니다.\n\n그리고 rapamycin, exercise, fasting, mitochondrial ETC inhibitor 등이 모두 효과를 낼 때,\n\n**mitochondria → TF → TFEB/TFE3/lysosome → proteostasis**\n\n같은 공통 downstream pathway로 수렴하는지도 볼 가치가 있습니다.\n\n이게 사람에서도 성립한다면 “mitochondrial enhancer”보다 **controlled mitochondrial hormetic drug**라는 전혀 다른 약물 설계 방향이 생깁니다.\n\n---\n\n# 2. 인간 뇌 1607명, 83만 개 myeloid cell 분석: AD에서 모든 microglia가 나빠지는 게 아니다\n### ★ 인간 자료로는 이번 주 최상위\n\n**Lee et al., Nature Genetics, 2026년 8월 11일**  \n*Plasticity of human microglia and brain perivascular macrophages in aging and Alzheimer's disease*\n\n규모부터 상당합니다.\n\n연구진은 **1,607명의 인간 prefrontal cortex**에서 얻은 **832,505개의 myeloid cell**을 분석했습니다. 연령 범위와 Alzheimer’s disease(AD) 병리 정도가 넓게 포함됐습니다.  \n\n여기서 **microglia**는 뇌에 상주하는 면역세포입니다. 뉴런 주변의 찌꺼기를 먹고, 손상을 감지하고, synapse를 조절합니다.\n\n기존에는 AD에서 활성화된 microglia를 대체로 “염증을 만드는 나쁜 세포”로 보는 경향이 있었습니다.\n\n이번 연구는 훨씬 복잡한 그림을 보여줍니다.\n\n연구진은 6개 큰 subclass 아래 **13개의 transcriptionally distinct myeloid subtype**을 분류했고, 나이와 AD 진행에 따라 이들의 비율과 상태가 달라졌습니다.  \n\n## 가장 흥미로운 세포: GPNMB-high microglia\n\nAD 병리가 진행될수록 **GPNMB 발현이 높은 disease-associated microglia**가 늘었습니다.\n\n그리고 이 세포들은 단순한 염증성 부산물이 아니었습니다.\n\n- AD polygenic risk가 집중되어 있었고\n- phagocytosis, 즉 물질을 먹어 치우는 능력이 높았으며\n- **MITF**라는 transcription factor가 이 상태를 유지하는 upstream regulator로 확인됐습니다.  \n\n더 재미있는 것은 이 세포의 효과가 **TREM2**에 의존했다는 점입니다.\n\n### TREM2란?\n\n**Triggering Receptor Expressed on Myeloid cells 2**.\n\nmicroglia 표면에 있는 receptor입니다. 지질·손상 신호를 감지하고 microglia의 생존과 phagocytosis를 조절합니다.\n\nTREM2 유전자 변이는 AD 위험을 크게 증가시키는 것으로 오래전부터 알려져 있습니다.\n\n이번 연구에서는 인간과 mouse 모델을 이용해 **이 GPNMB-high microglial state의 neuroprotective effect가 TREM2에 의존**한다는 기전까지 연결했습니다.  \n\n### APOE도 다시 등장한다\n\n**APOE**, 즉 apolipoprotein E도 여기 들어옵니다.\n\n연구진의 cell–cell interaction 분석에서는\n\n**APOE–SORL1  \nAPOE–TREM2**\n\n신호가 AD progression과 연결됐습니다.  \n\n그래서 APOE4 → tau라는 선형 그림보다는 실제로는:\n\n**APOE genotype  \n↕  \nmicroglial lipid sensing  \n↕  \nTREM2  \n↕  \nphagocytosis / inflammatory state  \n↕  \nAβ·tau pathology**\n\n라는 네트워크에 가깝습니다.\n\n### 왜 중요한가\n\nAD에서 “microglia를 억제하자”는 약은 너무 거친 전략일 가능성이 있습니다.\n\n오히려:\n\n**나쁜 inflammatory state는 억제하고  \n보호적인 TREM2–GPNMB state는 강화**\n\n하는 식으로 **microglial state engineering**을 해야 할 가능성이 커집니다.\n\n### 근거 수준\n**★★★★☆**\n\n인간 1,607명이라는 대규모 single-cell dataset과 인간·mouse 기능 검증을 같이 했다는 점이 강합니다.  \n\n### 과장 가능성\n**중간**\n\nGPNMB-high microglia가 모든 시기에서 항상 보호적이라는 뜻은 아닙니다. AD 진행 단계나 조직 위치에 따라 같은 세포 상태가 다른 효과를 낼 가능성이 있습니다.\n\n### 연구·투자 의미\n\n여기가 AI와 상당히 잘 맞습니다.\n\n기존 약 개발은:\n\n**gene → target → inhibitor**\n\n방식이었다면,\n\n여기는:\n\n**cell state A → desirable cell state B**\n\n를 목표로 할 수 있습니다.\n\n즉 single-cell foundation model이나 perturbation model로\n\n> 어떤 약물/TF perturbation이 노화 microglia를 TREM2-dependent protective state로 이동시키는가?\n\n를 예측할 수 있습니다.\n\n이건 **cell-state reprogramming**의 훨씬 현실적인 형태입니다. OSK처럼 세포의 나이 전체를 되감지 않아도 됩니다.\n\n---\n\n# 3. DunedinPACE를 이제 “동년배 중 몇 퍼센트로 빨리 늙는가”로 표현하려는 시도\n\n**Bourassa et al., medRxiv, 2026년 8월 14일**  \n*Age norms for DunedinPACE: An epigenetic pace of aging biomarker*\n\n이건 치료 논문은 아니지만 **longevity clinical trial 설계 측면에서 상당히 중요**합니다.\n\nDunedinPACE는 DNA methylation, 즉 DNA의 특정 CpG 위치에 붙는 methyl group 패턴으로 **현재 노화 속도**를 추정하려는 epigenetic biomarker입니다.\n\n기존 Horvath clock 등이:\n\n> “당신의 biological age가 53세다.”\n\n같은 개념에 가깝다면 DunedinPACE는:\n\n> “당신은 현재 1년에 생물학적으로 몇 년의 속도로 늙고 있는가.”\n\n에 더 가깝습니다.\n\n이번 연구는 **11개 cohort, 37,855명, 17~99세**를 meta-analysis해서 chronological age에 따른 DunedinPACE의 population norm을 만들었습니다. 성별 차이와 비선형성도 조사했고 longitudinal data로 확인했으며, age-normalized score가 임상 결과를 예측하는지도 평가했습니다.  \n\n### 왜 중요한가\n\n현재 longevity trial에는 큰 문제가 있습니다.\n\n사람의 실제 **lifespan을 endpoint로 삼으면 결과를 수십 년 기다려야 합니다.**\n\n따라서:\n\n- DunedinPACE\n- GrimAge\n- proteomic clocks\n- immune aging clocks\n\n같은 surrogate biomarker가 필요합니다.\n\n그런데 “DunedinPACE 1.03”이라고 말하면 임상의도 환자도 직관적으로 이해하기 어렵습니다.\n\n이번 연구 방향대로라면:\n\n> **“같은 나이 사람 중 노화속도가 상위 15%입니다.”**\n\n같은 population percentile로 바꿀 수 있습니다.\n\n그 순간 clock이 연구도구에서 **clinical biomarker** 쪽으로 한 단계 이동합니다.\n\n### 근거 수준\n**★★★☆☆**\n\nN=37,855는 매우 좋지만 **preprint**이며, clock 자체가 아직 노화 개입의 확립된 regulatory surrogate endpoint는 아닙니다.  \n\n### 가장 큰 과장 위험\n\n여기서는 매우 중요합니다.\n\n**epigenetic age가 감소했다 ≠ 수명이 늘었다.**\n\nclock은 biomarker입니다.\n\n약물이 특정 methylation pattern만 움직여도 clock이 젊어질 수 있는데, 그것이 실제 mortality risk를 감소시킨다는 보장은 없습니다.\n\n그래서 저는 longevity intervention을 평가할 때 하나의 clock만 보는 회사를 높게 평가하지 않습니다.\n\n적어도:\n\n**DNAm clock + proteome + immune phenotype + physical function + clinical endpoint**\n\n가 같이 움직여야 설득력이 있습니다.\n\n### 투자 의미\n\nLongevity diagnostic은 “새 clock 하나 더 만들기”보다 이제 **standardization과 clinical interpretation**이 경쟁력이 될 가능성이 큽니다.\n\n이번 논문이 바로 그 방향입니다.\n\n---\n\n# 4. 난소 전체를 3D로 세어 보니 난자 고갈이 생각보다 질서정연하다\n\n**D'Angelo et al., Nature Aging, 2026년 8월 12일**\n\n연구진은 **light-sheet microscopy + AI segmentation**을 이용해 mouse ovary 전체를 3차원으로 촬영하고, reproductive lifespan에 걸쳐 **85,000개 이상의 oocyte, 난모세포**를 지도화했습니다.  \n\n기존에는 난소를 얇게 잘라 일부 단면을 보고 전체 난자 수를 추정했습니다.\n\n이번에는 사실상 난소를 통째로 세었습니다.\n\n흥미로운 발견은 난자 수가 나이가 들면서 감소해도 **새로 activation되는 oocyte의 비율은 전체 reserve에 대해 거의 일정했다**는 것입니다. 또한 난자는 난소의 lateral axis에 더 집중되어 있었고, local oocyte density와 activation probability 사이에도 연관이 있었습니다.  \n\n### 의미\n\n즉 ovarian aging이:\n\n> “나이가 들수록 난소가 점점 더 무질서하게 난자를 소모한다”\n\n기보다는 일정 부분 **정량적인 depletion rule**을 따를 가능성이 있습니다.\n\n연구진은 differential-equation model로 activation과 loss kinetics까지 재현했습니다.  \n\n### 근거 수준\n**★★★☆☆**\n\n기술적으로 매우 좋은 mouse atlas입니다. 하지만 사람의 menopause timing을 그대로 설명하지는 않습니다.\n\n### 과장 가능성\n**낮음~중간**\n\n“난소가 자기 난자를 센다”라는 식의 언론 헤드라인은 재미있지만 실제로 난소가 숫자를 세는 sensing mechanism을 발견했다는 뜻은 아닙니다. 관찰된 결과가 **remaining reserve에 비례하는 activation dynamics**를 보인다는 의미에 가깝습니다.  \n\n### 연구·투자 아이디어\n\n여기서 진짜 질문은:\n\n**remaining follicle density를 감지하는 molecular feedback system이 존재하는가?**\n\n입니다.\n\n그게 밝혀지면 ovarian reserve depletion rate 자체를 조절하는 약물이 가능할 수 있습니다.\n\n그리고 이건 단순 fertility를 넘어 여성의 **reproductive aging을 intervention target으로 삼는 분야**와 직결됩니다.\n\n---\n\n# 5. 이번 주 longevity biotech: 큰 financing보다는 “virtual aging cell” 방향이 흥미롭다\n\nInsilico Medicine이 이번 주 공개적으로 강조한 **Virtual Aging Cell(VAC)** 접근은 biological age를 단순 prediction target으로 두지 않고, 세포 모델의 **conditioning variable**로 넣으려는 시도입니다. 보도에 따르면 이 multi-agent framework는 molecular/intracellular 수준에서 tissue·organ·organism까지 여섯 biological scale을 연결하고, target discovery와 cellular reprogramming에 활용하려 합니다.  \n\n아직 이것은 **검증된 biological simulator가 아닙니다.**\n\n그렇지만 방향은 상당히 맞다고 봅니다.\n\n보통 virtual cell 모델은:\n\n**cell type + perturbation → expression response**\n\n를 예측합니다.\n\nAging 연구에서는 사실:\n\n**cell type + age + disease + perturbation → future state**\n\n가 필요합니다.\n\n예를 들어 같은 OSK pulse도:\n\n- 20세 hepatocyte\n- 70세 hepatocyte\n- fibrotic hepatocyte\n\n에서 같은 결과가 나올 이유가 없습니다.\n\n### 근거 수준\n**★☆☆☆☆ — 플랫폼 공개 단계**\n\n독립적인 benchmark가 핵심입니다.\n\n### 과장 가능성\n**매우 높음**\n\n“virtual cell”이라는 단어가 실제 mechanistic simulation보다 앞서 나갈 위험이 있습니다. 현재 대부분의 AI cell model은 진정한 causal digital twin과는 거리가 있습니다.\n\n### 투자·연구 의미\n\n그래도 **aging-conditioned perturbation model** 자체는 좋은 thesis입니다.\n\nAI+aging 연구 관점에서는,\n\n**perturb-seq + longitudinal aging atlas + intervention dataset**\n\n을 묶어:\n\n> `P(cell state t+1 | current state, biological age, perturbation)`\n\n을 모델링하는 것이 단순 biological-age predictor보다 훨씬 가치가 있습니다.\n\n---\n\n# 이번 주 순위\n\n**1위 — mitochondrial stress → ELT-2 → lysosomal proteostasis → lifespan**  \n노화 기전 연구로 가장 새롭습니다. “미토콘드리아를 개선한다”는 통념보다 **적절한 mitochondrial stress가 lysosome을 강화해 수명을 늘린다**는 점이 중요합니다.  \n\n**2위 — 83만 인간 myeloid cell의 aging/AD atlas**  \n인간 규모가 압도적이고, **TREM2–GPNMB protective microglial state**라는 실제 therapeutic state가 보인다는 점이 좋습니다.  \n\n**3위 — DunedinPACE age norms**  \n새로운 노화 기전은 아니지만 longevity clinical trial이 살아남으려면 반드시 풀어야 할 **biomarker 표준화 문제**입니다.  \n\n**4위 — whole-ovary 3D aging atlas**  \nAI imaging과 mathematical aging model의 좋은 결합이며 reproductive longevity의 기초 데이터로 가치가 있습니다.  \n\n이번 주 전체에서 제가 가장 주목하는 연결은 **mitochondria와 lysosome**입니다. 지난주 tau–Complex I–RET에서는 미토콘드리아의 비정상 전자 흐름이 노화성 신경독성을 만들었고, 이번에는 반대로 **mild mitochondrial stress가 lysosomal proteostasis를 강화해 lifespan을 늘립니다.** 결국 “미토콘드리아 기능을 높이면 좋다/낮추면 나쁘다”가 아니라, **어떤 종류·강도의 mitochondrial state가 어떤 downstream stress response를 켜느냐**가 핵심이라는 쪽으로 그림이 점점 정교해지고 있습니다.\n",
+      "file": "reports/2026-08-17.md",
+      "verification": "기존 리포트 보관 · 개별 주장 재검증 전",
+      "sources": []
+    },
+    {
+      "id": "weekly-2026-08-24",
+      "title": "2026-08-24 노화·재생의학 주간 브리프",
+      "date": "2026-08-24",
+      "period": "2026년 8월 17일~8월 24일 공개분",
+      "summary": "CDK6·SASP, epigenetic clock 개입 분석, LMNA–STING, DAXX·반복서열, 재생세포 소진과 초장수 면역을 다룬 기존 브리프.",
+      "body": "# 노화·재생의학 주간 브리프\n\n> 기존 AI 리포트의 보관본입니다. 개별 주장은 재검증 전이며, 별점·순위는 당시 분석 의견입니다.\n\n**대상: 2026년 8월 17일~8월 24일 공개분**\n\n이번 주는 꽤 좋습니다. 특히 **① 이미 사람에게 쓰이는 CDK4/6 억제제를 senomorphic으로 재해석한 Nature Aging 논문, ② 51개 인간 intervention dataset을 이용해 epigenetic clock을 실제 임상 endpoint 후보로 검증한 Nature Medicine 분석, ③ nuclear envelope–STING 연결을 수명까지 밀어붙인 연구**가 중요합니다.\n\n제 판단으로는 이번 주 키워드는 **“senescent cell을 죽이는 것보다 그 상태와 inflammatory output을 정밀하게 제어한다”**입니다.\n\n---\n\n## 1. ★★★★★ Cyclin D1–CDK6를 막으면 노화세포의 염증을 줄이고 노령 마우스의 frailty가 개선된다\n\n**Nature Aging — 2026년 8월 20일**  \n*Inhibiting cyclin D1–CDK6 suppresses senescence-associated inflammatory gene expression and age-related functional decline*  \n[논문 DOI](https://doi.org/10.1038/s43587-026-01196-x)\n\n이번 주에는 이걸 먼저 읽는 게 좋습니다.\n\n### 배경\n\n**Cellular senescence, 세포 노화**란 세포가 영구적으로 증식을 멈추는 상태입니다. 문제는 이 세포들이 단순히 가만히 있는 게 아니라 **SASP(senescence-associated secretory phenotype)**라는 염증성 단백질 묶음을 분비한다는 것입니다.\n\nIL-6, chemokine, interferon 관련 단백질 등을 주변에 뿌리면서 주변 세포까지 기능을 망가뜨릴 수 있습니다.\n\n그런데 이상하게도 증식을 멈춘 senescent cell에서 원래 세포분열을 촉진하는 단백질인 **Cyclin D1(CCND1)**이 증가합니다.\n\n이번 연구가 그 이유를 상당히 깔끔하게 설명합니다.\n\n**Cyclin D1 + CDK6  \n→ DNA damage 증가  \n→ chromosome 조각이 세포질로 빠져나옴  \n→ cGAS–STING 활성  \n→ SASP와 interferon response 증가**\n\n입니다.  \n\n여기서 **cGAS–STING**은 원래 바이러스 DNA처럼 “세포질에 있어서는 안 되는 DNA”를 감지하는 선천면역 시스템입니다.\n\n노화세포에서는 자기 자신의 염색체 조각을 적으로 오인해 만성적으로 면역반응을 켜는 셈입니다.\n\n### 가장 중요한 실험\n\n노령 mouse liver에서 senescent hepatocyte의 Cyclin D1이 증가했고,\n\n- 간세포에서 Ccnd1을 유전적으로 제거하거나\n- **palbociclib**이라는 CDK4/6 inhibitor를 투여하자\n\nDNA damage와 interferon-related gene expression이 감소했습니다.\n\n더 중요한 것은 단순 molecular marker가 아니라 **frailty가 감소하고 physical performance도 개선**됐다는 것입니다.  \n\nPalbociclib은 새로 만든 실험약도 아닙니다. 이미 암 치료에 사용하는 CDK4/6 억제제입니다.\n\n### 왜 중요한가\n\nsenescence 치료는 보통 두 전략으로 나뉩니다.\n\n**Senolytic**  \n→ 노화세포 자체를 죽인다.\n\n**Senomorphic**  \n→ 노화세포는 살려두되 유해한 SASP를 억제한다.\n\n이번 결과는 두 번째 전략을 강하게 지지합니다.\n\n더구나 Cyclin D–CDK4/6 pathway를 senomorphic target으로 지목한 별도의 Nature Aging 연구도 지난달 나왔기 때문에 단일 연구실의 우연한 결과일 가능성도 조금 낮아졌습니다.  \n\n### 근거 수준\n\n**강한 전임상.**\n\n세포 기전 + 유전자 knockout + 자연 노령 mouse + 이미 알려진 약물의 pharmacological intervention까지 이어집니다.\n\n다만 **lifespan extension은 보여주지 않았고 사람 노화 실험도 아닙니다.**\n\n### 과장 가능성: 중간\n\n“Palbociclib을 먹으면 사람도 젊어진다”로 가면 바로 과장입니다.\n\nCDK4/6은 정상적으로 증식해야 하는 세포에도 중요합니다. 실제 암 치료에서도 골수억제 등 부작용이 문제가 됩니다.\n\n따라서 건강한 사람에게 장기간 CDK4/6 inhibitor를 투여하는 것은 전혀 다른 risk-benefit 문제입니다.\n\n### 투자 관점\n\n이 논문 때문에 **palbociclib 자체**가 좋은 longevity asset이 되는 것은 아닙니다.\n\n오히려 사업적으로 흥미로운 것은:\n\n**intermittent low-dose CDK6 inhibition  \n+ tissue targeting  \n+ SASP biomarker  \n+ CDK6-selective next-generation compound**\n\n입니다.\n\n특허가 끝나가는 oncology drug를 그대로 repurpose하는 것보다 **senomorphic therapeutic window를 새로 만드는 회사**가 더 가치 있을 가능성이 큽니다.\n\n### 연구 아이디어\n\n가장 먼저 하고 싶은 실험은:\n\n> **CDK6 inhibition을 아주 짧게 pulse로 줘도 SASP suppression이 오래 유지되는가?**\n\n입니다.\n\n그렇다면 chronic dosing을 피하면서 독성을 크게 줄일 수 있습니다.\n\n그리고 `CDK6 activity → CCF → cGAS/STING → SASP`를 single-cell 수준으로 측정하면 **CDK6-dependent senescence subtype**을 찾을 수도 있습니다.\n\n---\n\n# 2. ★★★★★ Epigenetic clock 가운데 실제 intervention에 반응하는 것은 무엇인가?\n\n**Nature Medicine — 2026년 8월 21일**  \n*Responsiveness of epigenetic aging biomarkers to longevity interventions in humans*  \n[논문 원문](https://www.nature.com/articles/s41591-026-04562-9)\n\n이건 longevity 산업 전체에서 꽤 중요한 논문입니다.\n\n### 무엇을 했나\n\n연구진은 **TranslAGE**라는 database를 만들면서,\n\n**51개의 인간 longitudinal intervention study**\n\n를 같은 pipeline으로 재분석했습니다.\n\n그리고 각 연구에서:\n\n- 16개 주요 epigenetic clock\n- 추가로 94개의 DNA methylation biomarker\n\n를 동일하게 계산했습니다.  \n\n즉\n\n> Horvath clock이 좋나?  \n> GrimAge가 좋나?  \n> DunedinPACE가 좋나?\n\n를 서로 다른 논문의 결과를 비교하는 대신 **같은 데이터와 분석 방식으로 직접 비교**했습니다.\n\n### 결과가 상당히 명확하다\n\n초기 세대 clock보다,\n\n**mortality prediction 또는 pace-of-aging을 학습한 2세대 이상 clock**\n\n이 intervention에 훨씬 안정적으로 반응했습니다.  \n\n특히:\n\n**DunedinPACE**  \n→ 16개의 intervention에서 유의하게 감소  \n→ 증가한 intervention은 1개\n\n였고, 전체 effect size도 가장 컸습니다.\n\n**PCGrimAge**는 통계적 일관성이 가장 강했습니다.  \n\n반면 Horvath/Hannum 같은 1세대 clock은 intervention에 따라 오르락내리락하면서 방향성이 약했습니다.\n\n### 더 재미있는 결과\n\n모든 “longevity intervention”이 clock을 잘 움직인 것도 아닙니다.\n\n예를 들어 **5개의 senolytic 연구**에서는 서로 다른 clock이 서로 반대 방향으로 움직이거나 연구 간 결과가 뒤집혔습니다. 연구진은 이것을 epigenetic aging 관점에서 senolytic effect가 아직 일관되지 않다는 사례로 들었습니다.  \n\n반대로 여러 연구에서:\n\n**anti-TNF therapy**\n\n와\n\n**Mediterranean diet**\n\n는 여러 2세대 clock이 같은 방향으로 움직이는 비교적 높은 consistency를 보였습니다.  \n\n### 왜 중요한가\n\n현재 longevity biotech의 최대 병목 중 하나가 이것입니다.\n\n사람의 **lifespan**을 endpoint로 잡으면 임상시험이 30년 걸립니다.\n\n따라서:\n\n> “이 약을 1년 복용하면 정말 수명을 늘릴 가능성이 있는가?”\n\n를 몇 달~몇 년 안에 판단할 surrogate endpoint가 필요합니다.\n\n이번 논문은 epigenetic clock을 그 방향으로 실제 시험해 본 가장 체계적인 작업 가운데 하나입니다.\n\nSteve Horvath도 같은 날 Nature Medicine News & Views에서 이를 **aging surrogate endpoint로서 clock의 행동을 체계적으로 시험한 연구**로 평가했습니다.  \n\n### 근거 수준\n\n**인간 데이터라는 점에서는 이번 주 최강.**\n\n하지만 새로운 RCT를 한 것은 아닙니다.\n\n기존 51개 intervention study를 재분석한 **secondary analysis**이며 이번 연구 자체가 새로운 참가자를 모집한 것은 아닙니다.  \n\n### 가장 중요한 과장 위험\n\n여기서 절대 등치하면 안 되는 것이:\n\n**epigenetic age ↓ = lifespan ↑**\n\n입니다.\n\n아직 아닙니다.\n\n약물이 DNA methylation만 움직여도 clock은 젊어질 수 있습니다.\n\n이번 연구가 보여준 것은:\n\n> **좋은 clock 후보가 intervention에 합리적으로 반응한다**\n\n까지입니다.\n\n그 clock을 낮추는 것이 수명을 늘린다는 인과관계까지 증명한 것은 아닙니다.\n\n### 투자 관점\n\n이 논문은 consumer biological-age testing 회사에는 오히려 약간 불편한 결과입니다.\n\n앞으로 경쟁력은:\n\n**“당신의 생물학적 나이는 43.7세입니다.”**\n\n같은 단일 숫자가 아니라,\n\n**DunedinPACE + PCGrimAge + immune/metabolic/inflammatory subscores**\n\n를 이용해 **어떤 aging axis가 실제로 움직였는지 설명하는 플랫폼**이 될 가능성이 큽니다.\n\n연구진도 여러 subscore를 가진 **explainable clock**이 더 mechanistic information을 제공한다고 결론내립니다.  \n\n---\n\n# 3. ★★★★☆ LMNA–CK2α가 STING을 제거해 inflammaging을 억제한다\n\n**Nature Communications — 2026년 8월 19일**  \n*CK2α restriction of STING accumulation underlies systemic aging*  \n[논문 원문](https://www.nature.com/articles/s41467-026-76351-4)\n\n이 연구는 1번 논문과 놀랄 만큼 잘 연결됩니다.\n\n1번은:\n\n**DNA damage → cytoplasmic DNA → cGAS–STING**\n\n을 보여줬습니다.\n\n이번 논문은 그 다음 질문:\n\n> **그렇다면 정상 세포는 왜 STING이 폭주하지 않게 유지되는가?**\n\n를 다룹니다.\n\n### 발견\n\n핵막을 구성하는 **Lamin A/C, LMNA**가 scaffold 역할을 합니다.\n\nLMNA가\n\n**STING + CK2α**\n\n를 핵 주변으로 모아줍니다.\n\nCK2α는 STING의 **Ser366**을 phosphorylation시키고, 그 결과 STING이 turnover되어 축적되지 않습니다.  \n\n즉 정상 상태는:\n\n**LMNA  \n→ CK2α가 STING을 적절히 제거  \n→ cGAS–STING 만성 활성 억제**\n\n입니다.\n\n노화나 progeria에서 nuclear envelope가 무너지면 이 제어가 깨집니다.\n\n### 동물 결과\n\n실험적 STING inhibitor인 **H-151**을 progeroid mouse에 투여하자:\n\n- bone-density loss 감소\n- 여러 조직의 senescence 감소\n- premature-aging phenotype 개선\n- **lifespan 연장**\n\n이 나타났습니다.  \n\n여기서 아주 재미있는 결과가 하나 있습니다.\n\n**STING을 완전히 knockout한 mouse에서는 survival benefit이 오히려 제한적**이었습니다.\n\n즉:\n\n> STING을 없애는 것이 아니라 **적당히 낮추는 것이 더 좋다.**\n\n는 결과입니다.  \n\n### 왜 중요한가\n\n노화 치료에 자주 보이는 패턴입니다.\n\nmTOR도 완전 제거가 아니고, immune signaling도 완전 제거가 아닙니다.\n\n**과활성화된 정상 생리 시스템을 젊은 수준으로 되돌리는 것**이 목표가 됩니다.\n\n### 근거 수준\n\n**강한 전임상 + lifespan.**\n\n다만 주된 lifespan evidence가 **progeria mouse**라는 상당히 큰 제한이 있습니다.\n\n일반적인 24개월 wild-type mouse aging과 LMNA-driven premature aging은 동일하지 않습니다.\n\n### 과장 가능성: 중간~높음\n\n“STING inhibitor가 장수약”은 아직 멉니다.\n\n하지만 **inflammaging drug target으로 STING의 우선순위가 올라갔다**고 보는 것은 타당합니다.\n\n### 투자/연구 의미\n\n특히 재미있는 건 **완전 inhibition보다 partial inhibition이 좋았다**는 사실입니다.\n\n따라서 좋은 asset은 가장 강한 STING inhibitor가 아니라:\n\n> **장기간 STING activity를 젊은 physiological range에 유지하는 compound**\n\n일 수 있습니다.\n\n노화 치료에서는 potency 경쟁보다 **dose-response control**이 훨씬 중요할 수 있습니다.\n\n---\n\n# 4. ★★★★☆ 노화한 뇌에서 chromatin이 풀리면 “잠자던 바이러스”가 깨어난다\n\n**Nature Neuroscience — 2026년 8월 17일**  \n*Microglia activation by derepression of endogenous retroviruses drives inflammation and cellular senescence*  \n[논문 원문](https://www.nature.com/articles/s41593-026-02404-y)\n\n개인적으로 기전 측면에서는 이번 주 가장 재미있는 논문 중 하나입니다.\n\n### Endogenous retrovirus란?\n\n인간과 동물의 genome에는 옛날 바이러스가 우리 조상의 생식세포에 들어온 흔적이 엄청나게 남아 있습니다.\n\n이를 넓게 **retrotransposable element, RTE**라고 부릅니다.\n\n정상 세포에서는 heterochromatin이라는 단단하게 접힌 chromatin 상태로 눌러놓기 때문에 대부분 발현되지 않습니다.\n\n그런데 노화하면서 **heterochromatin compaction이 느슨해지는 현상**이 나타납니다.\n\n그러면 잠자던 RTE가 발현됩니다.\n\n### DAXX가 핵심\n\n연구진은 **DAXX**라는 histone chaperone이 노화하면서 감소한다고 발견했습니다.\n\nDAXX는 histone variant H3.3 등을 이용해 이러한 반복서열을 억제하는 역할을 합니다.\n\nDAXX를 젊은 mouse의 microglia에서 제거했더니:\n\n**chromatin loosening  \n→ retrotransposon derepression  \n→ DNA damage  \n→ inflammatory/reactive microglia  \n→ microglial depletion  \n→ Apoe-high senescent microglia**\n\n라는 상태가 나타났습니다.  \n\n여기서 **microglia**는 뇌에 상주하는 면역세포입니다.\n\n그리고 senescence의 유지에는 **PML**, promyelocytic leukemia protein이라는 nuclear scaffold가 필요했습니다. DAXX를 과발현하면 다른 replicative-senescence model에서도 senescence가 억제됐습니다.  \n\n### 왜 중요한가\n\n이 결과는 상당히 아름다운 aging causal chain을 만듭니다.\n\n**epigenetic deterioration  \n→ genome의 오래된 viral sequence가 깨어남  \n→ innate immune system이 이를 감염처럼 인식  \n→ inflammation  \n→ senescence**\n\n입니다.\n\n즉 “epigenetic information loss”가 단순 correlation이 아니라 **염증을 만드는 구체적인 mechanism**을 가질 수 있습니다.\n\n### 근거 수준\n\n**강한 mechanistic mouse study.**\n\naging mouse와 여러 세포 실험이 있지만 이것을 인간 뇌 회춘 치료로 바로 연결할 수준은 아닙니다.\n\n### 과장 가능성: 중간\n\n“노화는 endogenous virus 때문이다”는 지나친 단순화입니다.\n\nRTE derepression은 노화의 여러 feedback loop 가운데 하나일 가능성이 큽니다.\n\n### 연구 아이디어\n\n여기는 AI 연구하기 좋습니다.\n\n노화 single-cell multiome에서:\n\n**RTE accessibility  \n+ RTE RNA  \n+ interferon signature  \n+ DAXX/H3.3  \n+ senescence state**\n\n를 동시에 모델링하면 어떤 RTE family가 실제 inflammatory driver인지 찾을 수 있습니다.\n\n인간에서 재현된다면 **RTE-selective silencing**이 brain aging intervention이 될 수도 있습니다.\n\n---\n\n# 5. ★★★★☆ 재생세포는 무한히 재생하지 못한다 — “stromal exhaustion” 발견\n\n**Nature Communications — 2026년 8월 19일**  \n*Injury-driven stromal exhaustion disrupts intrinsic regenerative capability*  \n[논문 원문](https://www.nature.com/articles/s41467-026-76108-z)\n\n재생의학 관점에서는 이번 주 이 논문이 가장 중요합니다.\n\n### 기존 상식\n\n뼈가 골절되면 bone marrow의 **Lepr⁺ Cxcl12⁺ stromal cell**이 활성화되어 osteoblast 계열로 분화하면서 새 뼈를 만듭니다.\n\n치유가 끝난 뒤에는 다시 정상적인 stem/progenitor pool로 돌아간다고 생각하기 쉽습니다.\n\n이번 연구는 그렇지 않을 수 있음을 보여줍니다.\n\n### 반복 손상\n\n같은 stromal population을 여러 차례 활성화시키자:\n\n**osteogenic potential ↓**\n\n하고 대신:\n\n**adipocyte differentiation ↑**\n\n가 일어났습니다.\n\n즉 뼈를 만들던 세포가 점점 **골수 지방세포 방향으로 운명 전환**했습니다.  \n\n연구진은 이것을 **stromal exhaustion**이라고 부릅니다.\n\n그리고 이 상태는 단순한 자연 노화 stromal cell과도 달랐습니다.\n\n### 놀라운 점: 이것은 senescence가 아니다\n\n연구진은 senescence marker도 조사했습니다.\n\nexhausted marrow에서 senescence-associated cell은 증가했지만 주로 **adipocyte**였습니다.\n\n정작 regenerative capacity를 잃은 stromal population 자체는 classical senescence로 설명되지 않았습니다.  \n\n즉:\n\n**stem-cell exhaustion ≠ cellular senescence**\n\n라는 매우 중요한 구분입니다.\n\n### Wnt/β-catenin\n\n원인은 **Wnt/β-catenin signaling 감소**와 연결됐습니다.\n\nβ-catenin을 제거하면 adipogenic conversion이 증가했고, 반대로 Wnt/β-catenin을 유전적 또는 약리적으로 활성화하면 osteogenesis가 부분적으로 회복됐습니다.  \n\n### 왜 중요한가\n\n“노화 조직을 고치려면 senescent cell만 없애면 된다”는 생각에 또 하나의 제동입니다.\n\n재생능력 감소에는:\n\n**senescence  \nstem-cell depletion  \nlineage drift  \nmetabolic exhaustion**\n\n이 서로 다른 상태로 존재할 수 있습니다.\n\nPartial reprogramming이 흥미로운 이유도 여기 있습니다.\n\n세포를 죽이는 대신 **잘못 굳어진 lineage state를 다시 plastic하게 만드는 것**이 더 적절할 수 있기 때문입니다.\n\n### 투자/연구 의미\n\northopedic regeneration뿐 아니라:\n\n- muscle satellite cell\n- intestinal stem cell\n- HSC\n- skin stem cell\n\n에서 비슷한 **activation-history-dependent exhaustion**이 있는지 찾아볼 가치가 큽니다.\n\n개인적으로는 상당히 좋은 연구 thesis입니다.\n\n---\n\n# 6. ★★★☆☆ 110세 이상에서 특이한 CD4 killer T cell이 크게 확장된다\n\n**Cell Reports — 2026년 8월 19일**  \n*CD4 CTLs in supercentenarians: Signs of adaptive expansion in healthy aging*  \n[논문 정보](https://resou.osaka-u.ac.jp/ja/research/2026/20260820_1)\n\n이건 실제 **사람 장수** 데이터라는 점에서 흥미롭습니다.\n\n### CD4 CTL이란?\n\n일반적으로 T cell은:\n\n**CD4 T cell**  \n→ 다른 면역세포를 지휘하는 helper 역할\n\n**CD8 T cell**  \n→ 감염세포나 암세포를 직접 죽이는 cytotoxic 역할\n\n로 나눕니다.\n\n그런데 **CD4 CTL(cytotoxic T lymphocyte)**은 CD4를 가지고 있으면서 직접 세포를 죽이는 특이한 population입니다.\n\n### 초장수인에서 무슨 일이 생기나\n\nsingle-cell profiling 결과 이 세포는 약 **100세 전후부터 크게 증가**했습니다.\n\n그리고 단순히 노화로 망가진 T cell이 아니었습니다.\n\nCD27/CD28을 단계적으로 잃으면서 cytotoxic phenotype을 얻었지만 **exhaustion state는 아니었습니다.**\n\n또 특정 T-cell clone 하나가 전체 CD4 CTL의 상당 부분을 차지할 정도로 clonal expansion이 심했습니다. 가장 큰 clone들의 평균 비중이 약 **33.3%**였습니다.  \n\n더 흥미롭게도 이 T-cell receptor sequence 가운데 여러 개가 **암 환자에서 증식한 T cell clone**, 특히 폐암 등에서 발견된 clone들과 일치했습니다.  \n\n연구진의 가설은:\n\n> 초고령기에 계속 발생하는 암세포나 비정상 세포에 대응하기 위해 면역계가 수동적으로 쇠퇴하는 대신 새로운 형태로 적응하는 것 아니냐\n\n는 것입니다.\n\n### 왜 중요한가\n\n이건 **immunosenescence = 면역계가 그냥 약해진다**는 단순 모델을 깨뜨립니다.\n\n극단적으로 오래 사는 사람에서는 일부 면역 compartment가 오히려 **강력하게 재편**될 수 있습니다.\n\n### 근거 수준\n\n**인간 데이터지만 관찰 연구.**\n\n여기가 가장 큰 한계입니다.\n\nCD4 CTL이 많아서 110세까지 산 것인지,\n\n110세까지 살았기 때문에 CD4 CTL이 이렇게 변한 것인지 알 수 없습니다.\n\n연구진도 CD4 CTL이 많으면 암이 적거나 오래 산다는 인과관계를 증명한 것이 아니라고 명확히 말합니다.  \n\n### 연구/투자 의미\n\nCentenarian omics에서 단순히 “무엇이 젊은 상태로 유지돼 있는가?”만 찾으면 절반을 놓칠 수 있습니다.\n\n더 좋은 질문은:\n\n> **극한의 노화에 성공적으로 적응하면서 새롭게 생기는 세포 상태가 무엇인가?**\n\n입니다.\n\n이 CD4 CTL은 그런 **adaptive longevity phenotype** 후보입니다.\n\n---\n\n# 7. 텔로미어 쪽: Hydra의 “불로”와 telomerase\n\n**Frontiers in Cell and Developmental Biology — 2026년 8월 18일**  \n*Telomerase expression and activity in the immortal cnidarian Hydra*  \n[논문 원문](https://www.frontiersin.org/journals/cell-and-developmental-biology/articles/10.3389/fcell.2026.1893030/full)\n\nHydra는 명확한 노화에 따른 사망률 증가가 거의 나타나지 않는 대표적인 **negligible-senescence organism**입니다.\n\n이번 연구는 Hydra vulgaris에서 실제 telomerase activity를 측정했습니다.\n\n### 결과\n\ntelomerase catalytic subunit인 **hyTERT**가:\n\n- 몸통 중간의 높은 proliferation zone에서 많이 발현되고\n- telomerase activity도 같은 위치에서 높았습니다.\n\n놀랍게도 telomerase activity는 immortalized human HEK293T cell과 비교할 정도로 높았습니다.  \n\n하지만 Hydra가 budding하거나 머리를 재생할 때 TERT가 추가로 올라가지는 않았습니다.\n\n즉:\n\n> 재생할 때 telomerase를 켜는 것이 아니라 **평생 기본적으로 켜놓고 tissue turnover를 유지**\n\n하는 모델에 가깝습니다.  \n\n### 근거 수준\n\n**흥미로운 기초생물학, 인간 번역성은 낮음.**\n\n무엇보다 연구진도 telomerase를 직접 억제해 Hydra가 노화하는지를 보여주지는 않았습니다.\n\n따라서:\n\n**telomerase가 높다 + Hydra가 늙지 않는다**\n\n라는 association이지 아직:\n\n**telomerase 때문에 Hydra가 늙지 않는다**\n\n는 인과관계는 아닙니다.  \n\n그래도 TERT를 “telomere 연장 효소”가 아니라 **지속적인 tissue renewal architecture의 일부**로 보는 데 좋은 비교생물학 자료입니다.\n\n---\n\n# 8. 직접 lifespan 논문 하나: 번식과 수명 사이의 metabolic checkpoint\n\n**Nature Communications — 2026년 8월 22일**  \n*A somatic checkpoint through NHR-49/HNF4α governs reproductive investment and longevity in C. elegans*  \n[논문 원문](https://www.nature.com/articles/s41467-026-77056-4)\n\n**NHR-49**는 선충에서 지방대사와 영양 상태를 감지하는 nuclear receptor이고, 포유류의 **PPARα/HNF4α**와 유사합니다.\n\nNHR-49가 없으면 sperm이 없는데도 oocyte가 계속 활성화되고 배출됩니다.\n\n그러면서:\n\n**yolk 소비  \n→ stored fat 고갈  \n→ lifespan 급감**\n\n이 일어났습니다.\n\noocyte로 yolk가 전달되는 것을 막으면 fat storage와 lifespan이 상당 부분 회복됐습니다.  \n\n즉 생식과 생존 사이의 trade-off가 단순 진화론적 이야기가 아니라 **somatic metabolic checkpoint**로 구현되어 있다는 결과입니다.\n\n다만 C. elegans이므로 사람의 난소나 longevity drug로 바로 연결하기에는 상당히 멉니다.\n\n---\n\n# Longevity biotech: 이번 주는 Network Bio의 $50M이 가장 눈에 띈다\n\n**2026년 8월 19일 — Network Bio, Series A $50M**  \n\nNetwork Bio는 전형적인 “노화약 회사”는 아니지만 **AI × aging/biology** 관점에서는 이번 주 산업 이벤트 중 가장 흥미롭습니다.\n\n회사는 여러 academic biobank를 연결해:\n\n**patient tissue  \n+ paired blood  \n+ molecular data  \n+ longitudinal clinical outcomes**\n\n를 AI training set으로 만들고 있습니다.\n\nMass General Brigham, University of Pennsylvania, University of Colorado Anschutz 등의 biobank를 연결했고, NVIDIA와 cell-free RNA foundation model도 구축하고 있습니다.  \n\n이번 $50M round에는 Section 32, Thiel Bio, Founders Fund, Breyer Capital 등이 참여했습니다.  \n\n### 제가 높게 보는 부분\n\nbiomedical AI에서 가장 복제하기 어려운 moat는 모델 자체보다:\n\n> **조직 + 혈액 + longitudinal phenotype가 제대로 연결된 사람 데이터**\n\n입니다.\n\n모델 architecture는 따라 할 수 있지만 이 데이터 권리는 따라 하기 어렵습니다.\n\nAging 연구로 확장하면 아주 이상적인 dataset입니다.\n\n예를 들어:\n\n**현재 tissue molecular state → 5년 후 질환/사망/기능저하**\n\n를 학습할 수 있기 때문입니다.\n\n### 위험\n\n“foundation model”이라는 단어만으로는 아무 가치가 없습니다.\n\n이 모델이 실제로:\n\n- unseen disease\n- prospective cohort\n- drug response\n\n를 얼마나 잘 예측하는지가 핵심입니다.\n\n현재 단계에서는 **data moat에 투자하는 회사**로 보는 편이 맞습니다.\n\n---\n\n## 이번 주 전체 순위\n\n제가 원문을 읽을 시간을 배분한다면:\n\n**1위 — Cyclin D1–CDK6 / senescence / palbociclib**  \n가장 즉각적으로 druggable하고 자연 노령 mouse의 기능까지 움직였습니다.\n\n**2위 — Nature Medicine epigenetic-clock benchmark**  \nlongevity clinical trial의 측정 문제를 직접 건드립니다. 특히 **DunedinPACE와 PCGrimAge가 1세대 clock보다 낫다는 결과**는 앞으로 논문과 회사 자료를 평가할 때 바로 사용할 수 있습니다.\n\n**3위 — LMNA–CK2–STING**  \nnuclear-envelope deterioration → inflammaging이라는 기전과 lifespan을 연결했고, **완전 억제가 아니라 partial suppression이 더 좋다**는 것이 특히 중요합니다.\n\n**4위 — DAXX–RTE–microglia senescence**  \nepigenetic deterioration가 어떻게 inflammation으로 변환되는지에 대한 상당히 좋은 causal mechanism입니다.\n\n**5위 — stromal exhaustion**  \n재생능력 저하를 senescence와 구별했다는 점이 중요합니다.\n\n**6위 — supercentenarian CD4 CTL**  \n인간 exceptional longevity를 “젊게 유지”가 아니라 **성공적인 면역 적응**으로 볼 단서를 줍니다.\n\n이번 주에는 **새로운 인간 partial-reprogramming 효능 데이터나 결정적인 NAD⁺ 임상결과**는 제가 확인한 최근 7일 자료에서는 보이지 않았습니다. Reprogramming 분야는 새 결과보다 기존 연구를 다룬 리뷰·대중 보도가 중심이어서 이번 브리프의 상위 항목에서 제외했습니다.\n\n그리고 이번 주 연구들을 하나의 그림으로 묶으면 꽤 흥미롭습니다.\n\n**chromatin/nuclear integrity 붕괴  \n→ DNA 또는 retroelement가 잘못된 장소에 나타남  \n→ cGAS–STING/innate immunity 활성  \n→ chronic inflammation  \n→ senescence와 조직 기능 저하**\n\n라는 축이 **CDK6, LMNA–CK2–STING, DAXX–RTE라는 서로 다른 세 논문에서 독립적으로 반복**됐습니다. 이것은 우연한 유행어 수준보다 조금 더 강한 신호로 보입니다. 당분간 제가 연구 타깃을 고른다면 **“genome integrity 자체를 완전히 복구한다”보다, genome disorder가 inflammatory output으로 변환되는 interface를 차단하는 것**에 우선순위를 둘 것 같습니다.\n",
+      "file": "reports/2026-08-24.md",
+      "verification": "기존 리포트 보관 · 개별 주장 재검증 전",
+      "sources": [
+        {
+          "title": "Cyclin D1–CDK6를 막으면 노화세포의 염증을 줄이고 노령 마우스의 frailty가 개선된다",
+          "url": "https://doi.org/10.1038/s43587-026-01196-x",
+          "note": "보관 원문에 포함된 실제 링크입니다. 해당 리포트의 개별 주장과 출처의 일치 여부는 재검증 전입니다."
+        },
+        {
+          "title": "Epigenetic clock 가운데 실제 intervention에 반응하는 것은 무엇인가?",
+          "url": "https://www.nature.com/articles/s41591-026-04562-9",
+          "note": "보관 원문에 포함된 실제 링크입니다. 해당 리포트의 개별 주장과 출처의 일치 여부는 재검증 전입니다."
+        },
+        {
+          "title": "LMNA–CK2α가 STING을 제거해 inflammaging을 억제한다",
+          "url": "https://www.nature.com/articles/s41467-026-76351-4",
+          "note": "보관 원문에 포함된 실제 링크입니다. 해당 리포트의 개별 주장과 출처의 일치 여부는 재검증 전입니다."
+        },
+        {
+          "title": "노화한 뇌에서 chromatin이 풀리면 “잠자던 바이러스”가 깨어난다",
+          "url": "https://www.nature.com/articles/s41593-026-02404-y",
+          "note": "보관 원문에 포함된 실제 링크입니다. 해당 리포트의 개별 주장과 출처의 일치 여부는 재검증 전입니다."
+        },
+        {
+          "title": "재생세포는 무한히 재생하지 못한다 — “stromal exhaustion” 발견",
+          "url": "https://www.nature.com/articles/s41467-026-76108-z",
+          "note": "보관 원문에 포함된 실제 링크입니다. 해당 리포트의 개별 주장과 출처의 일치 여부는 재검증 전입니다."
+        },
+        {
+          "title": "110세 이상에서 특이한 CD4 killer T cell이 크게 확장된다",
+          "url": "https://resou.osaka-u.ac.jp/ja/research/2026/20260820_1",
+          "note": "보관 원문에 포함된 실제 링크입니다. 해당 리포트의 개별 주장과 출처의 일치 여부는 재검증 전입니다."
+        },
+        {
+          "title": "텔로미어 쪽: Hydra의 “불로”와 telomerase",
+          "url": "https://www.frontiersin.org/journals/cell-and-developmental-biology/articles/10.3389/fcell.2026.1893030/full",
+          "note": "보관 원문에 포함된 실제 링크입니다. 해당 리포트의 개별 주장과 출처의 일치 여부는 재검증 전입니다."
+        },
+        {
+          "title": "직접 lifespan 논문 하나: 번식과 수명 사이의 metabolic checkpoint",
+          "url": "https://www.nature.com/articles/s41467-026-77056-4",
+          "note": "보관 원문에 포함된 실제 링크입니다. 해당 리포트의 개별 주장과 출처의 일치 여부는 재검증 전입니다."
+        }
+      ]
+    },
+    {
+      "id": "weekly-2026-08-31",
+      "title": "2026-08-31 노화·재생의학 주간 브리프",
+      "date": "2026-08-31",
+      "period": "2026년 8월 24일~8월 31일 공개·보도분",
+      "summary": "cGAS의 위치별 기능, 난소의 mtDNA 신호, senolytic 투여 시점, CCL5–CCR5와 근육 이식체를 다룬 기존 브리프.",
+      "body": "# 노화·재생의학 주간 브리프\n\n> 기존 AI 리포트의 보관본입니다. 개별 주장은 재검증 전이며, 별점·순위는 당시 분석 의견입니다.\n\n**대상: 2026년 8월 24일~8월 31일 공개·보도분**\n\n이번 주는 꽤 의미가 있습니다. 특히 지난 몇 주간 계속 부상했던 **cGAS–STING–inflammaging** 축에 중요한 수정이 들어왔습니다. 단순히 “cGAS–STING을 끄면 좋다”가 아니라, **cGAS는 세포질에서는 염증을 만들지만 핵 안에서는 오히려 genome을 안정시키는 보호 기능이 있다**는 결과가 나왔습니다. 여기에 난소 노화, 면역노화, senolytic timing 연구까지 합치면 이번 주의 큰 주제는 **“노화 경로를 통째로 제거하지 말고, 공간·시간·세포상태에 따라 선택적으로 조절하라”**입니다.\n\n제가 원문을 읽을 우선순위는 **① cGAS의 이중 역할, ② 난모세포 mtDNA–cGAS–STING, ③ p16 senolytic timing, ④ CCL5–CCR5 면역노화** 순입니다.\n\n---\n\n## 1. ★★★★★ cGAS를 없앴더니 오히려 수명이 짧아졌다\n**Nature Aging, 2026년 8월 25일**  \n*cGAS-deficient mice display premature aging associated with derepression of LINE1 elements and inflammation*  \n[논문 원문](https://www.nature.com/articles/s43587-026-01206-y)\n\n이 논문은 이번 주 가장 중요합니다. **cGAS(cyclic GMP–AMP synthase)**는 원래 세포질에 DNA가 나타나면 이를 감지하는 선천면역 센서입니다. 정상적으로 DNA는 핵이나 미토콘드리아 안에 있어야 하므로 세포질 DNA는 감염이나 세포손상의 신호가 됩니다. cGAS가 이를 감지하면 **cGAMP**라는 신호분자를 만들고, 이것이 **STING**을 활성화해 interferon과 염증반응을 일으킵니다.\n\n그래서 최근 노화 연구에서는 대체로:\n\n**노화 → DNA/mtDNA가 세포질로 샘 → cGAS → STING → inflammaging**\n\n이라는 그림이 강했고, 따라서 cGAS를 막으면 노화를 늦출 수 있지 않겠느냐는 생각이 자연스러웠습니다.\n\n그런데 이번 연구에서는 **cGAS knockout mouse가 오히려 빨리 늙었습니다.** Wild-type mouse의 median survival은 2.01년이었는데 cGAS KO는 1.64년이었고, frailty도 증가했습니다.  \n\n### 왜 이런 역설이 생겼나\n\n핵심은 **핵 안의 cGAS**였습니다.\n\n우리 genome의 상당 부분에는 **LINE1(Long Interspersed Nuclear Element-1)**이라는 retrotransposon이 들어 있습니다. 이것은 과거부터 genome 안에 자리잡아 온 일종의 “자가 복제 가능한 유전 요소”입니다. 젊은 정상세포에서는 대부분 단단한 heterochromatin 안에 묶여 꺼져 있습니다.\n\n여기서 **H3K9me3**라는 histone modification이 중요합니다. Histone H3의 lysine 9에 methyl group 세 개가 붙은 상태로, 유전자 영역을 단단히 잠가 transcription을 억제하는 대표적 heterochromatin 표지입니다.\n\n이번 논문에서는 핵의 cGAS가 이 H3K9me3 구조를 유지하는 데 관여했습니다.\n\n**nuclear cGAS 존재  \n→ heterochromatin 유지  \n→ LINE1 억제**\n\n반대로 cGAS를 없애자:\n\n**H3K9me3 구조 흐트러짐  \n→ chromatin이 열림  \n→ LINE1 transcription 증가  \n→ LINE1 RNA가 reverse transcription되어 cDNA 생성  \n→ cDNA가 세포질에 쌓임  \n→ 염증**\n\n이 일어났습니다. 인간 primary fibroblast에서도 cGAS knockdown을 하면 LINE1 RNA와 ORF1p가 증가해 이 기능이 어느 정도 보존되어 있음을 보여줬습니다.  \n\n### 가장 중요한 약물개발 포인트\n\n더 중요한 실험이 있습니다.\n\n**cGAS 단백질을 없앤 것과 cGAS 효소활성을 막은 것이 같지 않았습니다.**\n\ncGAS의 cGAMP 합성활성을 화학적으로 억제해도 LINE1 derepression 현상이 재현되지 않았습니다. 즉 genome 안정화 기능은 cGAS의 DNA-sensing catalytic function과 별개일 가능성이 큽니다.  \n\n따라서:\n\n**cGAS degrader / 완전 제거**  \n→ 위험할 가능성\n\n반면\n\n**cGAS catalytic inhibitor 또는 downstream STING inhibitor**  \n→ nuclear cGAS의 chromatin 보호 기능은 보존할 가능성\n\n이라는 엄청나게 중요한 차이가 생깁니다.\n\n### 근거 수준\n**강한 전임상.**\n\n전체 lifespan cohort가 WT 99마리, KO 76마리로 비교적 크고, mouse lifespan + frailty + chromatin + LINE1 + 인간세포 실험까지 연결됩니다. 다만 태어날 때부터 cGAS가 없는 germline KO와 성인에게 약물을 투여하는 것은 매우 다릅니다.  \n\n### 과장 가능성\n**중간.**\n\n이 논문을 “cGAS가 노화를 막는다”고 해석해도 틀립니다. 세포질에서는 여전히 cGAS가 inflammaging을 촉진합니다.\n\n정확한 모델은:\n\n**cytoplasmic cGAS = 노화 촉진 가능**  \n**nuclear cGAS = genome/heterochromatin 보호**\n\n라는 **compartment-specific dual function**입니다.\n\n### 투자·연구 의미\n\n이번 주 가장 강한 투자 thesis는 이겁니다.\n\n> **노화 분야에서는 cGAS 자체보다 STING 또는 cGAS의 catalytic activity를 선택적으로 조절하는 쪽이 안전성이 더 좋을 수 있다.**\n\n특히 cGAS protein degrader를 개발하는 회사라면 이 논문은 상당히 중요한 safety signal입니다.\n\n연구적으로는 `nuclear cGAS ↔ H3K9me3 ↔ LINE1`을 노화세포에서 정량화하고, **cGAS의 nuclear/cytosolic localization을 선택적으로 조절하는 약물**을 찾는 것이 매우 흥미롭습니다.\n\n---\n\n## 2. ★★★★★ 노화 난자에서 mtDNA가 새고, 그 염증신호가 주변 세포까지 전염된다\n**Nature Aging, 2026년 8월 28일**  \n*Mitochondrial DNA leakage in oocytes activates cGAS-STING signaling to drive ovarian aging*  \n[논문 원문](https://www.nature.com/articles/s43587-026-01195-y)\n\n1번 논문과 같이 읽으면 훨씬 재미있습니다.\n\n**oocyte = 난모세포**, 즉 성숙한 난자가 되기 전 생식세포입니다.\n\n노화한 난모세포에서는 미토콘드리아 기능이 떨어지면서 **mtDNA, mitochondrial DNA가 세포질로 누출**됐습니다. 그러면 세포질 cGAS가 이를 감지합니다.\n\n**mtDNA leakage  \n→ cGAS  \n→ cGAMP  \n→ STING  \n→ sterile inflammation**\n\n여기까지는 익숙한 구조입니다.\n\n그런데 예상 밖의 다음 단계가 있습니다.\n\n난모세포가 만든 **cGAMP 자체가 gap junction을 통해 주변 granulosa cell로 이동**했습니다. Granulosa cell은 난모세포를 둘러싸고 영양·호르몬·성숙 신호를 제공하는 난소 세포입니다.\n\n즉:\n\n**노화 난모세포 하나의 mitochondrial damage  \n→ cGAMP 생성  \n→ 주변 granulosa cell로 신호 전달  \n→ 주변 세포에서도 STING 활성  \n→ 난포 전체가 inflammatory state로 변함**\n\n이라는 구조입니다.  \n\n### 인과관계 검증도 꽤 좋다\n\n연구진은 난모세포의 mitochondrial dysfunction을 만들기 위해 세 가지 독립적인 방법을 사용했습니다.\n\n**TFAM knockout**  \nTFAM은 mitochondrial DNA 유지·복제에 필수적인 단백질입니다.\n\n**OPA1 knockdown**  \nOPA1은 mitochondrial inner membrane fusion과 cristae 유지에 중요한 단백질입니다.\n\n**PINK1 deletion**  \nPINK1은 손상된 미토콘드리아를 제거하는 mitophagy 경로의 핵심 단백질입니다.\n\n세 모델 모두:\n\n**mitochondrial stress → mtDNA leakage → cGAS–STING**\n\n을 재현했습니다.\n\n더 강한 것은 **oocyte-specific Cgas deletion** 또는 **STING inhibitor H-151**을 사용하면 난소 기능저하가 완화됐다는 점입니다.  \n\n### 왜 중요한가\n\n난소 노화를 단순히:\n\n> “난자가 소진된다.”\n\n라고 보는 모델에서 한 단계 나갑니다.\n\n남아 있는 난모세포 자체가 mitochondrial damage를 일으키고, **염증 신호를 주변 niche로 퍼뜨리면서 난소 기능을 적극적으로 악화**시킬 수 있다는 것입니다.\n\n그리고 1번 논문과 결합하면 굉장히 흥미로운 치료 전략이 나옵니다.\n\n**cGAS 완전 제거는 장기적으로 위험할 수 있지만, STING을 적절히 억제하면 mitochondrial DNA-induced inflammation을 차단할 수 있다.**\n\n지난주의 LMNA–STING 논문과도 같은 방향입니다.\n\n### 근거 수준\n**강한 mouse mechanistic study.**\n\n다중 mitochondrial perturbation + genetic rescue + pharmacological rescue가 있습니다. 하지만 사람 난소에서 therapeutic efficacy를 보여준 것은 아닙니다.\n\n### 과장 가능성\n**중간.**\n\n“난소 노화의 원인은 mtDNA leakage다”라고 하면 과장입니다. 난소 노화에는 난포 고갈, chromosomal segregation defect, DNA damage, stromal fibrosis, endocrine 변화 등이 모두 관여합니다.\n\n다만 이 결과는 **druggable inflammatory amplification loop**를 하나 발견했다는 의미가 큽니다.\n\n### 투자·연구 의미\n\novarian longevity 분야에서:\n\n**mitochondrial stabilizer + STING modulation**\n\n조합은 꽤 좋은 thesis입니다.\n\n특히 cGAMP가 세포 간 gap junction으로 이동한다는 점 때문에 **개별 난자를 회춘시키지 않아도 inflammatory niche를 차단하는 방식**이 가능할 수 있습니다.\n\n---\n\n## 3. ★★★★☆ Senolytic은 “언제 투여하느냐”가 무엇을 투여하느냐만큼 중요하다\n**Aging Cell, 2026년 8월 26일**  \n*Timing-Dependent Clearance of p16-Positive Cells Mitigates Radiation-Induced Accelerated Aging*  \n[논문 원문](https://onlinelibrary.wiley.com/doi/full/10.1111/acel.70693)\n\n이 연구는 senescence 분야에서 꽤 중요한 교정입니다.\n\n**p16^INK4a**와 **p21^CIP1**은 모두 세포주기를 멈추게 하는 cyclin-dependent kinase inhibitor이고 senescence marker로 자주 사용됩니다. 하지만 둘을 “같은 노화세포 marker”로 취급하면 안 된다는 것이 점점 명확해지고 있습니다.\n\n연구진은 mouse에 sublethal whole-body irradiation을 해서 암 치료 후 나타나는 **therapy-induced accelerated aging**을 모델링했습니다.\n\n그런 다음 INK-ATTAC mouse를 이용해 **p16-positive cell만 선택적으로 제거**했습니다.\n\n### 1개월 후 제거\n\n방사선 조사 한 달 뒤에는 이미 **p21 증가와 telomere-associated DNA damage foci(TAF)**가 나타났지만 p16-positive cell burden은 아직 크게 늘지 않았습니다.  \n\n이때 p16-positive cell을 제거해도:\n\n**median survival 560일 → 573.5일**\n\n로 사실상 개선이 없었고, frailty·motor function·cognition도 좋아지지 않았습니다.  \n\n### 4개월 후 제거\n\n반면 네 달 뒤에는 brain, liver, muscle 등에서 p16-positive cell이 상당히 축적돼 있었습니다.\n\n이때 제거하자:\n\n- frailty 감소\n- motor function 개선\n- 일부 cognition 개선\n- blood–brain barrier 회복\n- 간 대사 이상 개선\n- telomere-associated DNA damage 감소\n\n가 나타났습니다.  \n\n전체 성별을 합치면 median survival은 **725 → 786.5일**로 늘었지만 통계적으로 유의하지 않았습니다(p=0.1668). 여성만 보면 **696.5 → 743일**로 유의한 survival benefit이 있었고 남성에서는 검출되지 않았습니다.  \n\n### 왜 중요한가\n\nsenolytic trial이 실패했을 때 흔히:\n\n> “이 약이 senescent cell을 못 죽인다.”\n\n라고 결론내립니다.\n\n하지만 실제로는:\n\n> **그 시점에 그 약이 겨냥하는 senotype이 존재하지 않았을 수도 있습니다.**\n\n이번 모델에서는:\n\n**early damage state → p21 중심**  \n**later persistent senescence → p16 중심**\n\n이라는 시간축이 나타났습니다.\n\n즉 앞으로 senolytic clinical trial은 **calendar dosing**보다 **biomarker-gated dosing**으로 가야 할 가능성이 큽니다.\n\n### 근거 수준\n**강한 전임상, 그러나 특수 모델.**\n\n자연노화가 아니라 radiation-induced accelerated aging이고, 약물이 아니라 유전자 기반 p16 cell clearance입니다.\n\n### 과장 가능성\n**중간~높음.**\n\n전체 lifespan extension이 통계적으로 유의했다고 말하면 틀립니다. 여성 subgroup에서만 survival effect가 명확했습니다.\n\n### 투자·연구 의미\n\n저라면 “더 강한 senolytic”보다:\n\n**p16 / p21 / SASP / TAF / immune-clearance state를 동시에 측정하는 senotype diagnostic**\n\n쪽을 주목합니다.\n\n약을 투여하기 전에:\n\n> **이 사람에게 지금 제거해야 할 senescent population이 실제로 존재하는가?**\n\n를 알아야 합니다.\n\n이건 senolytic 분야에서 상당히 중요한 companion-diagnostic opportunity입니다.\n\n---\n\n## 4. ★★★★☆ 노화 T세포가 골수에 “백혈구 생산 방향을 바꾸라”고 명령한다 — 기존 HIV 약으로 일부 되돌림\n**Nature Aging, 2026년 8월 26일**  \n*Cytotoxic CD4+ T cells induce age-associated myelopoiesis through CCL5–CCR5 signaling*  \n[논문 원문](https://www.nature.com/articles/s43587-026-01209-9)\n\n노화하면 혈액에서 **myeloid cell**, 특히 neutrophil 쪽 비중이 높아지고 lymphocyte 비중은 줄어드는 **myeloid skewing**이 나타납니다.\n\n그 결과 **NLR(neutrophil-to-lymphocyte ratio)**가 올라가는데, 사람에서도 높은 NLR은 mortality와 연관됩니다.  \n\n이번 연구는 그 원인을 골수의 특이한 **cytotoxic CD4 T cell**에서 찾았습니다.\n\n노령 mouse 골수에서는 CCL5-high cytotoxic CD4 cell이 크게 늘었고, 젊은 mouse에서는 거의 없던 이 population이 old mouse에서는 CD4 cell의 25% 이상을 차지했습니다.  \n\n### 기전\n\n이 T cell들은 chronic TCR stimulation을 받아 mitochondrial membrane potential과 respiration이 떨어진 상태였습니다.\n\n**TCR = T-cell receptor**, T세포가 항원을 인식하는 수용체입니다.\n\n그 mitochondrial stress가:\n\n**mtDNA release  \n→ cGAS–STING  \n→ CCL5 secretion**\n\n을 촉진합니다.  \n\nCCL5는 chemokine, 즉 세포 간 이동과 분화를 조절하는 신호 단백질입니다.\n\n노화한 hematopoietic stem/progenitor cell에서는 CCL5 receptor인 **CCR5**가 증가합니다.\n\n그래서:\n\n**old CD4 CTL → CCL5  \n→ CCR5 on HSC/GMP  \n→ myeloid differentiation ↑  \n→ neutrophil ↑  \n→ NLR ↑**\n\n가 됩니다.\n\n### 가장 흥미로운 부분: maraviroc\n\n**Maraviroc**은 이미 사람에게 승인된 HIV 치료제입니다. HIV가 세포로 들어갈 때 사용하는 CCR5 receptor를 막습니다.\n\n23개월 된 늙은 mouse에 maraviroc을 한 달 투여하자:\n\n- GMP/myeloid progenitor 감소\n- neutrophil 감소\n- NLR 정상화\n- lung/liver neutrophil infiltration 감소\n- inflammatory cytokine 감소\n- glucose·albumin·간효소 일부 개선\n- 근력과 locomotor coordination 개선\n\n이 나타났습니다.  \n\n### 흥미로운 모순\n\n지난주 초장수인 연구에서는 **cytotoxic CD4 T cell이 110세 이상 사람에게 크게 확장**되는 현상을 봤습니다.\n\n이번 논문에서는 cytotoxic CD4 T cell이 노화를 악화시킵니다.\n\n둘 중 하나가 틀렸다기보다 **CD4 CTL이라는 이름 아래 서로 다른 clone/state가 섞여 있을 가능성**이 큽니다.\n\n즉:\n\n**암/감염 감시를 담당하는 adaptive CD4 CTL**은 유익할 수 있고,\n\n**골수에서 CCL5를 과다분비하는 mitochondrial-stressed CD4 CTL**은 해로울 수 있습니다.\n\n이 heterogeneity가 중요합니다.\n\n### 근거 수준\n**중간~강한 전임상.**\n\nadoptive transfer, CCR5 knockout, CCL5 blocking, old-mouse drug treatment까지 상당히 잘 연결됩니다. 하지만 사람에게 maraviroc을 anti-aging 목적으로 사용한 자료는 없습니다.\n\n### 투자·연구 의미\n\n여기서는 새 약을 만드는 것보다 **repurposing path가 매우 짧다**는 점이 매력적입니다.\n\n다만 사람에서는 먼저:\n\n**CCL5-high CD4 CTL burden + CCR5-high HSPC + NLR**\n\n이 실제 aging phenotype과 연결되는지 확인해야 합니다.\n\n좋은 임상개발 전략은 healthy people 전체가 아니라 **high-NLR / inflammatory myeloid-skewed elderly subgroup**부터 잡는 것입니다.\n\n---\n\n## 5. ★★★★☆ 피부 밑에 “계속 운동하는 근육 조직”을 이식해 전신 효과를 낸다\n**Nature Aging, 2026년 8월 26일**  \n*Contractile myografts confer systemic anti-aging benefits*  \n[논문 원문](https://www.nature.com/articles/s43587-026-01190-3)\n\n이건 재생의학 쪽에서 이번 주 가장 신선합니다.\n\n연구진은 자신의 muscle cell을 배양·분화한 뒤 피부 밑에 이식해 **myograft**를 만들었습니다.\n\n이 조직은 vascularization되고 mature muscle 구조를 형성하면서 **스스로 계속 수축**했습니다.  \n\n노령 mouse에서는 약 14~15주 동안:\n\n- lean mass 증가\n- 근육량 증가\n- bone density 개선\n- metabolic/inflammatory marker 개선\n\n등이 관찰됐습니다. 주요 aged-mouse experiment는 n=8 수준입니다.  \n\n### 왜 근육 하나가 전신을 바꾸나\n\n근육은 단순한 운동기관이 아니라 큰 **endocrine organ**입니다.\n\n수축하면 **myokine**이라는 signaling protein들을 분비합니다.\n\n이 myograft에서도:\n\nIL-6, LIF, GDF15, FSTL1, FGF2, decorin, follistatin, SPARC\n\n등이 증가했습니다.  \n\n따라서 핵심 아이디어는:\n\n> 운동을 흉내 내는 약 하나를 찾는 대신, **계속 수축하면서 여러 endocrine signal을 자연스럽게 내는 살아 있는 조직을 이식한다.**\n\n입니다.\n\n게다가 myograft를 유전자 조작해서 **PTH(parathyroid hormone)**나 **growth hormone** 같은 therapeutic protein을 지속적으로 분비하게 할 수도 있었습니다.  \n\n### 근거 수준\n**중간 전임상.**\n\n흥미로운 mouse proof-of-concept지만 lifespan 자료가 없고 표본이 작습니다.\n\n### 과장 가능성\n**높음.**\n\n“운동 없이 운동효과를 얻는다”는 식으로 보도하기 쉽지만 실제 exercise는 심폐·신경·혈관·뼈·면역계에 훨씬 복잡한 자극을 줍니다.\n\n### 투자·연구 의미\n\n저라면 이것을 **anti-aging implant**보다:\n\n> **retrievable, programmable living drug factory**\n\n로 봅니다.\n\n자가세포 기반 조직을 넣고 원하는 cytokine/peptide를 지속 분비시킬 수 있다면 recombinant protein을 계속 주사하는 것과 다른 플랫폼이 됩니다.\n\n핵심 기술문제는:\n\n**분비량 control, on/off switch, 제거 가능성, fibrosis, 장기 안정성, human-scale manufacturing**\n\n입니다.\n\n---\n\n## 6. ★★★☆☆ 장수 프로바이오틱 후보 B. pseudocatenulatum — 그런데 핵심 대사산물에는 큰 모순이 있다\n**Nature Aging, 2026년 8월 25일**  \n*A geroprotective probiotic and its functional metabolite counteract inflammaging to extend healthspan*  \n[논문 원문](https://www.nature.com/articles/s43587-026-01181-4)\n\n연구진은 여러 중국 human cohort에서 aging과 microbiome을 분석해 **Bifidobacterium pseudocatenulatum**이 나이가 들수록 감소한다는 것을 발견했습니다.\n\n이를 naturally aged mouse에 투여하자:\n\n- 장 항상성 개선\n- 여러 장기의 inflammaging 감소\n- 운동·인지기능 개선\n- healthspan 개선\n\n이 나타났습니다. **lifespan 연장을 보여준 것은 아닙니다.**  \n\n그리고 효과를 일부 매개하는 metabolite로 **5-AVAB(5-aminovaleric acid betaine)**을 찾았습니다. 사람에서도 나이에 따라 감소했고, mouse에 투여하면 probiotic 효과 일부가 재현됐습니다. senescent human mesenchymal stem cell에서도 SA-β-gal과 mitochondrial ROS를 줄이는 실험이 있습니다.  \n\n### 그런데 여기에는 상당히 큰 문제점이 있다\n\n5-AVAB은 다른 이름으로 **δ-valerobetaine**입니다.\n\n2021년 *Nature Metabolism* 연구에서는 이 물질이 carnitine을 감소시키고 **mitochondrial fatty-acid oxidation을 억제**, Western diet 상태에서 visceral fat과 hepatic steatosis를 악화시키는 **diet-dependent obesogen**으로 보고됐습니다.  \n\n또 2023년 사람 연구에서도 overweight/obesity 집단에서 높은 5-AVAB가 더 나쁜 glucose metabolism, obesity 및 hepatic steatosis와 연관됐고 이후 glucose deterioration까지 예측했습니다.  \n\n이건 그냥 사소한 불일치가 아닙니다.\n\n### 왜 오히려 흥미로운가\n\n아마:\n\n- dose\n- 식이 상태\n- 나이\n- 조직\n- carnitine 상태\n- microbiome context\n\n에 따라 효과가 정반대로 갈 수 있다는 뜻입니다.\n\n노화 분야에서 흔히 보는 **hormesis/context dependency**일 수도 있습니다.\n\n### 근거 수준\n**중간.**\n\n인간 cohort association + 자연노령 mouse intervention + 인간세포가 결합되어 있지만 human intervention은 아닙니다.\n\n### 과장 가능성\n**매우 높음.**\n\n지금 5-AVAB supplement를 “장수 대사산물”로 팔기 시작한다면 근거보다 마케팅이 앞선 것입니다.\n\n### 투자·연구 의미\n\n개인적으로는 **5-AVAB 단독 drug보다 strain-level live biotherapeutic**이 더 흥미롭습니다.\n\nB. pseudocatenulatum이 여러 대사산물을 동시에 조절할 수 있기 때문입니다.\n\n후속 연구에서 반드시 해야 할 것은 **5-AVAB dose × diet × carnitine × age interaction matrix**입니다.\n\n---\n\n## 7. ★★★☆☆ 건강한 식사는 epigenetic clock을 약간 젊게 보이게 한다 — 하지만 효과는 작다\n**Nature Communications, 2026년 8월 29일**  \n*Associations between diet quality, epigenetic aging and epigenome in two population-based cohorts*  \n[논문 원문](https://www.nature.com/articles/s41467-026-77064-4)\n\nRhineland Study에서 **6,470명**, 평균 56.3세를 대상으로 10가지 diet-quality score와 blood DNA methylation을 비교하고, 독립적인 EPIC-Potsdam cohort에서 검증했습니다.  \n\n여러 건강식 패턴은 대체로:\n\n**GrimAge acceleration ↓  \nPhenoAge acceleration ↓**\n\n와 연관됐습니다.\n\n특히 DASH, Nordic diet, 낮은 Dietary Inflammatory Index가 비교적 일관적이었습니다. Nordic diet score 1 SD 증가가 replication cohort에서 GrimAge acceleration 약 0.26년, PhenoAge acceleration 약 0.30년 감소와 연관됐습니다.  \n\n### 흥미로운 부분\n\n서로 다른 healthy-diet score에서 “잘 먹는 사람”이 완전히 같은 사람들이 아니었습니다.\n\n그런데 각각 다른 CpG methylation 변화를 만들어도 downstream biological pathway는 상당 부분 같은 곳으로 수렴했습니다.  \n\n즉 특정 “마법의 식단”보다:\n\n> ultra-processed / inflammatory dietary pattern을 줄이고 전반적인 diet quality를 높이는 것\n\n이 더 중요한 신호일 수 있습니다.\n\n### 근거 수준\n**인간 대규모 관찰연구. 인과 근거는 약함.**\n\n주된 분석은 cross-sectional이므로 건강한 사람이 건강한 식사를 선택한다는 reverse causation이나 socioeconomic/lifestyle confounding을 완전히 제거할 수 없습니다.\n\n### 과장 가능성\n**높음.**\n\n“Nordic diet로 biological age가 0.3년 젊어졌다”라고 표현하면 틀립니다.\n\n**clock acceleration과 통계적 association이 약간 낮았다**는 것입니다.\n\n그리고 지난주 정리했듯:\n\n**epigenetic clock ↓ ≠ lifespan ↑**\n\n입니다.\n\n### 투자 의미\n\n단독 epigenetic-age test나 특정 식단 프로그램의 moat는 낮습니다.\n\n반면 longitudinal biomarker와 실제 임상결과를 묶는:\n\n**diet → methylome → proteome/metabolome → disease trajectory**\n\n플랫폼은 훨씬 가치가 있습니다.\n\n---\n\n# Longevity biotech: Retro Biosciences가 RTR-242 Phase 1 용량을 더 올린다\n\n**2026년 8월 26일 공개된 임상 업데이트**에서 Retro Biosciences는 **RTR-242** Phase 1 healthy-volunteer trial을 기존 76명에서 **108명으로 확대하고 두 개의 고용량 cohort를 추가**한다고 밝혔습니다.  \n\nRTR-242는 노화한 lysosome의 acidity를 회복시켜 **autophagy**, 즉 세포 내 손상 단백질·organelle recycling을 개선하려는 경구 약물입니다. 최종적으로 Alzheimer’s/Parkinson’s 같은 neurodegeneration을 노립니다. 현재까지 회사가 공개한 범위에서는 큰 safety signal이 없었고, 바로 그 때문에 dose ceiling과 명확한 biological-response dose를 아직 잡지 못해 더 높은 용량으로 올라간다는 설명입니다.  \n\n이걸 “trial이 실패했다”라고 읽는 것도, “안전성이 증명됐다”라고 읽는 것도 둘 다 너무 빠릅니다.\n\n현재는 **Phase 1 dose-finding**입니다.\n\n제가 다음에 볼 데이터는 네 가지입니다.\n\n**lysosomal pH target engagement**,  \n**autophagic flux 변화**,  \n**brain/CNS exposure**,  \n그리고 결국 **인지저하 환자에서 Phase 2 efficacy**입니다.\n\n투자 관점에서는 “독성이 없어서 더 올라갈 수 있다”는 것은 약한 positive signal이지만, **효과가 나는 biological dose를 아직 찾지 못했다는 것 역시 동시에 사실**입니다.  \n\n---\n\n# 이번 주에 특별히 없었던 것\n\n제가 확인한 **8월 24~31일의 주요 peer-reviewed 논문과 biotech 발표**에서는 다음 영역에는 판도를 바꿀 신규 자료가 없었습니다.\n\n**Partial reprogramming:** 새로운 인간 ER-100 efficacy 결과 없음. 이번 주 검색되는 reprogramming 자료는 주로 review/기존 연구 재노출입니다.\n\n**NAD⁺:** 인간에서 기능·질환 endpoint를 크게 바꾼 신규 intervention 결과 없음.\n\n**Telomere/TERT:** 8월 27일 mouse leukocyte telomere shortening에 관한 Perspective는 있었지만 신규 치료효과나 lifespan intervention은 아닙니다.  \n\n따라서 이 분야들을 억지로 숫자 채우기 위해 넣지는 않았습니다.\n\n---\n\n# 이번 주에 제가 가장 중요하게 보는 큰 그림\n\n이번 주 논문 네 개가 놀랄 정도로 하나의 구조로 모입니다.\n\n**① mitochondrial 또는 genomic stress가 생긴다.**\n\n↓  \n\n**② DNA 또는 retroelement-derived DNA가 잘못된 compartment로 나온다.**\n\n↓  \n\n**③ cGAS–STING 같은 innate immune sensor가 반응한다.**\n\n↓  \n\n**④ chronic inflammation이 생긴다.**\n\n↓  \n\n**⑤ senescence, immune skewing, ovarian decline 같은 조직 노화가 발생한다.**\n\n그런데 동시에 1번 논문은 한 가지 중요한 경고를 줍니다.\n\n> **그 경로의 구성요소 자체를 없애면 안 될 수도 있다.**\n\ncGAS는 세포질에서는 염증 sensor지만 핵에서는 **heterochromatin과 LINE1을 억제하는 genome guardian** 역할을 합니다.\n\n그래서 현재 가장 설득력 있는 노화치료 철학은 점점:\n\n**“노화 관련 단백질을 제거한다”**\n\n에서\n\n**“젊은 생리적 범위와 올바른 세포 compartment로 다시 조정한다”**\n\n쪽으로 이동하고 있습니다.\n\n이번 주 논문 중 하나만 원문을 읽는다면 **cGAS–LINE1 논문**, 두 개를 읽는다면 거기에 **난모세포 mtDNA–cGAS–STING 논문**을 붙이는 것을 추천합니다. 서로 반대처럼 보이는 두 결과를 같이 봐야 cGAS–STING을 실제 drug target으로 어떻게 다뤄야 하는지가 보입니다.\n",
+      "file": "reports/2026-08-31.md",
+      "verification": "기존 리포트 보관 · 개별 주장 재검증 전",
+      "sources": [
+        {
+          "title": "cGAS를 없앴더니 오히려 수명이 짧아졌다",
+          "url": "https://www.nature.com/articles/s43587-026-01206-y",
+          "note": "보관 원문에 포함된 실제 링크입니다. 해당 리포트의 개별 주장과 출처의 일치 여부는 재검증 전입니다."
+        },
+        {
+          "title": "노화 난자에서 mtDNA가 새고, 그 염증신호가 주변 세포까지 전염된다",
+          "url": "https://www.nature.com/articles/s43587-026-01195-y",
+          "note": "보관 원문에 포함된 실제 링크입니다. 해당 리포트의 개별 주장과 출처의 일치 여부는 재검증 전입니다."
+        },
+        {
+          "title": "Senolytic은 “언제 투여하느냐”가 무엇을 투여하느냐만큼 중요하다",
+          "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/acel.70693",
+          "note": "보관 원문에 포함된 실제 링크입니다. 해당 리포트의 개별 주장과 출처의 일치 여부는 재검증 전입니다."
+        },
+        {
+          "title": "노화 T세포가 골수에 “백혈구 생산 방향을 바꾸라”고 명령한다 — 기존 HIV 약으로 일부 되돌림",
+          "url": "https://www.nature.com/articles/s43587-026-01209-9",
+          "note": "보관 원문에 포함된 실제 링크입니다. 해당 리포트의 개별 주장과 출처의 일치 여부는 재검증 전입니다."
+        },
+        {
+          "title": "피부 밑에 “계속 운동하는 근육 조직”을 이식해 전신 효과를 낸다",
+          "url": "https://www.nature.com/articles/s43587-026-01190-3",
+          "note": "보관 원문에 포함된 실제 링크입니다. 해당 리포트의 개별 주장과 출처의 일치 여부는 재검증 전입니다."
+        },
+        {
+          "title": "장수 프로바이오틱 후보 B. pseudocatenulatum — 그런데 핵심 대사산물에는 큰 모순이 있다",
+          "url": "https://www.nature.com/articles/s43587-026-01181-4",
+          "note": "보관 원문에 포함된 실제 링크입니다. 해당 리포트의 개별 주장과 출처의 일치 여부는 재검증 전입니다."
+        },
+        {
+          "title": "건강한 식사는 epigenetic clock을 약간 젊게 보이게 한다 — 하지만 효과는 작다",
+          "url": "https://www.nature.com/articles/s41467-026-77064-4",
+          "note": "보관 원문에 포함된 실제 링크입니다. 해당 리포트의 개별 주장과 출처의 일치 여부는 재검증 전입니다."
+        }
+      ]
+    },
+    {
+      "id": "weekly-2026-09-07",
+      "title": "2026-09-07 노화·재생의학 주간 브리프",
+      "date": "2026-09-07",
+      "period": "2026년 9월 1일~9월 7일 공개분",
+      "summary": "Semaglutide, Hippo–IGF2 간 재생, tau·말초 면역, 뼈 재생 organoid와 노화 clock을 다룬 기존 브리프.",
+      "body": "# 노화·재생의학 주간 브리프\n\n> 기존 AI 리포트의 보관본입니다. 개별 주장은 재검증 전이며, 별점·순위는 당시 분석 의견입니다.\n\n**대상: 2026년 9월 1일~9월 7일 공개분**\n\n이번 주는 질이 좋습니다. 특히 **① 늦은 나이에 시작한 semaglutide가 실제 mouse lifespan을 연장한 Nature 논문**, **② 늙은 간의 재생 실패를 Hippo–IGF2 축으로 되돌린 Cell Stem Cell 논문**, 그리고 tau 연구에서는 **③ tau를 줄이지 않고도 말초 면역 priming을 끊어 신경퇴행을 막은 Nature Neuroscience 논문**이 중요합니다. 기존 논문을 이번 주 기사로 다시 포장한 것은 가급적 제외했습니다.\n\n---\n\n## 1. ★★★★★ Semaglutide를 늦은 나이에 시작해도 노령 암컷 마우스 수명이 늘었다\n**Nature, 2026년 9월 2일 — *Late-life semaglutide treatment slows ageing and extends lifespan in female mice***  \n[Nature 원문](https://www.nature.com/articles/s41586-026-10940-7)\n\n이번 주 1위이고, 올해 geroscience 결과 중에서도 상당히 중요한 편입니다.\n\n연구진은 **20개월 된 암컷 C57BL/6 mouse**에게 semaglutide를 매일 피하주사했습니다. 즉 발달기나 중년부터 예방적으로 시작한 것이 아니라 이미 상당히 늙은 뒤 개입했습니다. Lifespan cohort는 control 39마리, semaglutide 40마리였고, median lifespan이 **742일 → 834일**, 약 92일 늘었습니다. 음식 섭취량은 약 24% 감소했습니다.  \n\n그런데 단순히 “덜 먹어서 오래 살았다”로 끝나지 않았습니다. 별도 cohort에서 운동능력, 근력, glucose tolerance, spatial memory가 좋아졌고, hematopoietic stem cell의 myeloid skewing이 감소했으며 hippocampus의 neural stem cell/neurogenesis도 개선됐습니다. 염증·senescence·DNA damage·mitochondrial dysfunction·proteostasis 같은 여러 aging hallmark도 함께 움직였습니다.  \n\n특히 눈에 띄는 것은 **NAD⁺**입니다. Semaglutide는 간과 근육에서 **NAD⁺ 농도와 NAD⁺/NADH ratio를 증가시키고 여러 sirtuin 발현을 올렸으며 plasma IGF1은 낮췄습니다.** 즉 GLP-1 약이 체중 감량제 이상의 효과를 내는 배경에 고전적인 longevity network인 `NAD–sirtuin–IGF1/FOXO`가 실제로 걸려 있을 가능성이 생겼습니다.  \n\n또 연구진은 semaglutide와 동일한 약 24% 섭취감소를 유도한 **calorie restriction(CR)**을 직접 비교했습니다. 두 개입이 상당수 기능을 비슷하게 보존했지만, exploratory behavior, spatial memory, glucose control은 semaglutide 쪽에서 baseline보다 좋아지는 양상까지 나타났습니다. 따라서 일부 효과는 단순한 calorie reduction 이상일 가능성이 있습니다.  \n\n**왜 중요한가:** 지금까지 GLP-1 계열의 심혈관·신장·간·대사 이득을 “비만과 당뇨가 줄어서 여러 질병이 동시에 좋아진다”고 설명할 수 있었습니다. 이 논문은 한 단계 더 나아가 **GLP-1R activation이 systemic aging trajectory 자체를 움직일 가능성**을 직접 제기합니다.\n\n**근거 수준: ★★★★☆.** 자연노화 mouse에서 lifespan까지 보고 n도 geroscience 연구로서는 괜찮고, lifespan·기능·분자지표를 동시에 봤다는 점이 강합니다. 그러나 **암컷 한 strain뿐**이고 사람 lifespan 자료는 전혀 없습니다. 연구진도 인간에서 aging outcome을 보는 장기간 연구가 필요하다고 명시합니다.  \n\n**과장 가능성: 중간~높음.** “마우스 수명 12% → 인간도 8~10년 더 산다” 같은 환산은 근거가 없습니다. 또한 건강한 정상체중 노인에서 장기간 GLP-1 치료의 risk–benefit은 비만·당뇨 환자와 전혀 다를 수 있습니다.\n\n**투자 의미:** semaglutide 그 자체의 발견보다 **incretin biology가 geroscience에서 검증된 플랫폼 축이 될 가능성**이 중요합니다. 차별화 지점은 기존 GLP-1을 복제하는 것보다 `노인 대상 dosing + lean-mass preservation + 다중 agonist + aging biomarker` 조합에 있을 가능성이 큽니다.\n\n**연구 아이디어:** 우선순위는 명확합니다. `male replication → pair-fed control → tissue-specific GLP-1R knockout → NAD/metabolome/immune-aging clock` 순으로 보면 semaglutide가 어떤 조직을 직접 건드리고 어떤 효과가 섭취량 감소의 간접결과인지 분해할 수 있습니다.\n\n---\n\n## 2. ★★★★★ 노화한 간이 재생하지 못하는 이유 중 하나는 IGF2를 다시 켜지 못하기 때문이다\n**Cell Stem Cell, 2026년 9월 4일 — *IGF2 acts downstream of Hippo signaling to regulate organ growth and restore liver regeneration in aging***  \n[PubMed](https://pubmed.ncbi.nlm.nih.gov/42697194/)\n\n**IGF2 = insulin-like growth factor 2**입니다. 태아와 신생아 시기의 빠른 성장을 강하게 지원하는 성장인자입니다.\n\n연구진은 어린 mouse liver에서는 Igf2가 높게 발현되다가 출생 후 **Hippo pathway**가 이를 직접 억제해 간의 성장에 브레이크를 건다는 것을 보였습니다. Hippo pathway는 YAP/TAZ 같은 성장 프로그램을 제어해 “장기가 언제 그만 커야 하는가”를 결정하는 핵심 회로입니다.  \n\n그런데 성체 간이 심하게 손상되면 정상적으로는 Hippo signaling이 완화되고 **Igf2가 다시 켜져 regeneration program이 작동**합니다. 문제는 늙은 mouse에서는 이 Igf2 재활성화가 제대로 되지 않았다는 것입니다. **외부에서 Igf2를 다시 발현시키자 늙은 간의 재생능력이 회복됐습니다.** 혈중 IGF2도 국소적인 부족을 보완할 수 있었습니다.  \n\n**왜 중요한가:** “노화하면 줄기세포가 그냥 망가진다”보다 훨씬 actionable한 설명입니다. 노화한 조직에는 과거에 쓸 수 있었던 **developmental regeneration program이 남아 있는데, injury 후 그것을 다시 켜는 신호가 실패한다**는 모델입니다.\n\n여기서 1번 semaglutide 논문과 재미있는 대비가 생깁니다. Semaglutide는 systemic **IGF1을 낮추면서** longevity phenotype을 보였고, 이 논문은 injury 때 **IGF2를 잠깐 올리면** regeneration이 회복됩니다. 둘은 모순이라기보다 오히려 중요한 설계 원칙을 암시합니다.\n\n> **평상시에는 growth signaling을 낮게 유지하고, 손상 시에는 국소적으로 강하고 짧은 regenerative pulse를 준다.**\n\n노화치료가 결국 이런 **시간적 제어**를 필요로 할 가능성이 큽니다.\n\n**근거 수준: ★★★★☆.** developmental genetics, injury model, aged mouse rescue가 연결된 좋은 mechanistic study입니다. 하지만 인간 aged liver에서 IGF2 therapy를 보여준 것은 아닙니다.\n\n**과장 가능성: 중간.** “IGF2가 간을 젊게 만든다”는 표현은 과합니다. 이 결과는 주로 **손상 후 재생 capacity**입니다. 또한 Hippo–YAP–IGF 계열은 강력한 성장 프로그램이므로 지속적·전신적 활성화는 종양생물학 측면에서 매우 신중해야 합니다.\n\n**투자 의미:** chronic systemic IGF2 drug보다는 **간 수술·급성손상·fibrosis 이후에 transient/local delivery하는 mRNA, protein depot, targeted vector**가 훨씬 설득력 있는 product profile입니다.\n\n**연구 아이디어:** 다른 장기에서도 `노화 → developmental growth signal 재활성화 실패`가 공통현상인지 찾는 것이 좋습니다. Liver IGF2처럼 **젊은 regeneration 때만 잠깐 켜지는 secreted factor**를 kidney, muscle, skin, intestine에서 systematic하게 찾으면 꽤 좋은 target-discovery program이 됩니다.\n\n---\n\n## 3. ★★★★★ Tau를 그대로 놔둬도 말초 면역 priming을 차단하니 뇌가 보호됐다\n**Nature Neuroscience, 2026년 9월 3일 — *Priming of CD8+ T cells by peripheral dendritic cells exacerbates tau-mediated neurodegeneration***  \n[Nature Neuroscience 원문](https://www.nature.com/articles/s41593-026-02427-5)\n\nTau 연구에 중요한 추가 조각입니다.\n\n**cDC1(conventional type 1 dendritic cell)**은 외부에서 얻은 단백질 조각을 **MHC-I**에 올려 CD8 cytotoxic T cell에게 보여주는 데 특화된 dendritic cell입니다. 이를 **cross-presentation**이라고 합니다.\n\nTauopathy mouse에서는 손상된 뇌에서 나온 antigen이 뇌 밖으로 빠져나가 **deep cervical lymph node, 심부경부 림프절**로 이동하고, 여기서 cDC1이 이를 CD8 T cell에게 제시합니다. 활성화된 CD8 T cell이 다시 뇌로 들어가 microglia·astrocyte activation과 neurodegeneration을 증폭시킨다는 모델입니다.  \n\n연구진이 cDC1을 유전적으로 제거하거나 antigen cross-presentation 능력을 깨뜨리자 CD8 T-cell brain infiltration이 크게 줄고 hippocampus 등 뇌 위축과 신경퇴행이 보호됐습니다.  \n\n여기서 가장 중요한 결과는 **tau 자체가 크게 줄지 않았다는 것**입니다. cDC1 deficiency에도 AT8 phospho-tau와 insoluble tau burden은 크게 변하지 않았습니다. 즉,\n\n**tau pathology → immune amplification → neurodegeneration**\n\n에서 후반부 immune amplification만 끊어도 뇌를 상당히 보호할 수 있다는 뜻입니다.  \n\n사람의 PSP, Pick disease, corticobasal degeneration 뇌에서도 CD8 T-cell infiltration 증가가 확인됐지만, 사람에서 실제 cDC1 cross-presentation이 원인이라는 것은 아직 입증되지 않았습니다.  \n\n**왜 중요한가:** tau 치료를 반드시 “tau를 제거하는 약”으로만 생각할 필요가 없어집니다. Tau가 이미 축적되어 있어도 **손상→항원제시→T-cell attack이라는 downstream amplifier**를 제거해 functional decline을 늦출 가능성이 있습니다.\n\n**근거 수준: ★★★★☆.** mouse genetics는 강하고 사람 tauopathy 조직도 보강됩니다. 그러나 인간 인과증거는 아직 없습니다.\n\n**과장 가능성: 중간.** “알츠하이머는 자가면역질환이다”라고 단순화하면 틀립니다. 이것은 tau pathology를 증폭시키는 여러 회로 중 하나입니다.\n\n**투자/연구 의미:** 전신 CD8 T cell이나 cDC1을 없애는 방식은 감염·암 면역감시를 건드립니다. 더 매력적인 것은 **brain-draining lymph node에서 특정 antigen cross-presentation만 줄이거나, pathogenic TCR clonotype을 찾아내는 방식**입니다. Tau peptide/MHC immunopeptidomics + TCR sequencing + single-cell 데이터를 연결하면 꽤 직접적인 계산생물학 프로젝트가 됩니다.\n\n---\n\n## 4. ★★★★☆ “뼈를 만드는 세포”보다 “임시 재생조직을 만들어 몸이 스스로 뼈를 만들게 한다”\n**Cell Stem Cell, 2026년 9월 3일 — *Endothelialized callus organoids drive rapid regeneration of critical-size segmental long bone defects***  \n[PubMed](https://pubmed.ncbi.nlm.nih.gov/42692019/)\n\n연구진은 사람 **periosteum-derived skeletal progenitor**, 즉 골막 유래 골격 전구세포와 endothelial cell을 함께 배양해 **hECO(human endothelialized callus organoid)**를 만들었습니다.\n\n세포들은 스스로 fracture callus와 유사한 구조를 형성했고, endothelial cell이 skeletal progenitor 증식, extracellular matrix 성숙, hypertrophic cartilage 형성을 촉진해 **endochondral ossification**, 즉 연골을 거쳐 뼈가 형성되는 정상 골절 치유 프로그램을 재현했습니다.  \n\n이 조직을 면역결핍 mouse의 critical-size tibial defect에 넣으면 빠른 host vascularization과 뼈 재생을 유도했습니다. 특히 흥미로운 것은 이식한 human cell이 영구히 자리를 차지한 것이 아니라 **초기 재생을 시작시킨 뒤 점차 host cell로 대체**됐다는 점입니다.  \n\n**왜 중요한가:** 재생의학의 제품 개념이 바뀔 수 있습니다.\n\n기존에는 “이식한 줄기세포가 새로운 조직이 되어야 한다”고 생각했다면, 여기서는 이식물이 **temporary biological instruction scaffold**로 작동합니다.\n\n> 이식체가 몸 안에 평생 살아남을 필요 없이, 정상적인 regeneration sequence를 시작시키고 사라진다.\n\n이 방식은 장기적으로 cell replacement보다 다루기 쉬울 가능성이 있습니다.\n\n**근거 수준: ★★★☆☆.** 사람 세포 + organoid + in vivo regeneration이 결합됐지만 면역결핍 mouse 단계입니다. Large-animal과 사람 데이터가 필요합니다.\n\n**과장 가능성: 중간~높음.** 아직 “사람의 큰 골절 결손을 치료했다”는 것이 아닙니다.\n\n**투자 의미:** moat는 stem cell 자체보다 **GMP-compatible organoid manufacturing, vascularization, batch potency assay, cryopreservation, implantation workflow**에 생길 가능성이 큽니다. 재생의학에서 “살아 있는 임시 scaffold”라는 플랫폼은 뼈 이외 장기로도 확장할 수 있습니다.\n\n---\n\n## 5. ★★★★☆ Epigenetic clock은 90세까지 살지는 예측하지만, 정신이 멀쩡한 90세는 구별하지 못했다\n**Journals of Gerontology: Series A, 2026년 9월 1일 — *Epigenetic Clocks of Biological Aging and Cognitively Healthy Longevity***  \n[Oxford Academic 원문](https://academic.oup.com/biomedgerontology/advance-article/doi/10.1093/gerona/glag215/8778776)\n\n이건 화려하지 않지만 longevity trial 설계에는 중요합니다.\n\nWomen’s Health Initiative Memory Study의 **5,844명 여성**에서 15개의 DNA-methylation clock을 baseline에서 측정한 뒤 장기간 추적했습니다. 1,726명은 cognitive impairment 없이 90세까지 생존했고, 956명은 cognitive impairment가 있으면서 90세까지 생존했으며, 2,611명은 90세 전에 사망했습니다.  \n\n거의 모든 clock은 longevity를 어느 정도 예측했고, 특히 mortality·physiology를 학습한 후기 세대 clock이 강했습니다. Biological aging이 1 SD 빠를 때 90세 생존 odds는 **PCGrimAge OR 0.64, GrimAge2 0.66, PCPhenoAge 0.73, DunedinPACE 0.77** 수준이었습니다.  \n\n그런데 결정적인 약점이 있었습니다.\n\n**어떤 clock도 “90세까지 인지가 정상인 사람”과 “90세까지 살지만 cognitive impairment가 생긴 사람”을 잘 구별하지 못했습니다.**  \n\n**왜 중요한가:** epigenetic clock이 **mortality biomarker로서 유효할 수 있다는 것**과 **healthspan biomarker라는 것**은 다른 주장입니다. 이번 연구는 둘을 매우 깔끔하게 분리합니다.\n\n지난달 정리했던 intervention benchmark에서 DunedinPACE/PCGrimAge가 약물과 lifestyle intervention에 상대적으로 일관되게 반응했던 것과 합치면, 이 clock들은 “전신적인 mortality-related aging”에는 꽤 쓸 만해 보입니다. 하지만 뇌 healthspan을 대표한다고 볼 근거는 부족합니다.\n\n**근거 수준: ★★★★☆.** 대규모 인간 장기 추적이라는 강점이 있습니다. 그러나 observational association이고 여성 cohort입니다.\n\n**과장 가능성: 높음.** “내 biological age가 8세 젊으니 치매 위험도 낮다”는 식의 consumer interpretation은 이 데이터로 정당화되지 않습니다.\n\n**투자 의미:** biological-age 회사가 **하나의 숫자**만 제공하는 모델은 점점 약해집니다. 경쟁력은 `mortality clock + cognitive/neurodegeneration markers + immune age + organ-specific clocks`를 분리해 보여주는 쪽에 있을 가능성이 큽니다.\n\n---\n\n## 6. ★★★☆☆ 미토콘드리아 UPR은 항상 보호적인 hormesis가 아니다\n**npj Dementia, 2026년 9월 2일 — *Matrix and intermembrane space-specific mitochondrial stress response in Alzheimer’s disease***  \n[Nature 원문](https://www.nature.com/articles/s44400-026-00137-0)\n\n**UPRmt(mitochondrial unfolded protein response)**는 미토콘드리아 내부에서 단백질 folding 문제가 생겼을 때 chaperone·protease 등을 올려 회복시키는 stress response입니다. 그래서 longevity 연구에서는 종종 “적당히 UPRmt를 켜면 좋다”는 mitohormesis 관점으로 다뤄집니다.\n\n이번 연구는 미토콘드리아도 한 덩어리로 보면 안 된다고 합니다.\n\nAD-like human microglial cell에서 **matrix**에 misfolded protein stress를 주면 강한 NF-κB/immune activation, OXPHOS 붕괴, mtROS 증가와 cell death가 나타났습니다. 반면 **intermembrane space(IMS)** stress는 type-I interferon response와 antioxidant defense 억제가 더 특징적이었습니다.  \n\n더 흥미로운 것은 UPRmt transcription factor인 **ATF5를 knockdown했더니** mitochondrial membrane potential이 회복되고 mtROS와 cell death가 감소했으며 extracellular Aβ도 줄었다는 결과입니다. 즉 만성 APP stress 상황에서는 지속적인 ATF5-UPRmt가 보호반응이 아니라 **maladaptive response**가 될 수 있습니다.  \n\n**왜 중요한가:** 지난번 선충 연구에서 mild mitochondrial stress가 lysosomal proteostasis와 lifespan을 개선했던 것과 정반대처럼 보입니다. 실제 결론은 더 세밀합니다.\n\n**UPRmt ON = 좋음**이 아니라,\n\n**stress의 강도 × 지속시간 × mitochondrial compartment × cell type**\n\n에 따라 hormesis와 toxicity가 갈립니다.\n\n**근거 수준: ★★☆☆☆~★★★☆☆.** 기전은 재미있지만 immortalized microglial-like cell과 인공 proteotoxic construct를 사용했습니다. 논문 스스로도 in vivo 및 patient-derived validation 부족을 주요 한계로 명시합니다.  \n\n**과장 가능성: 높음.** 지금 ATF5 inhibitor를 AD drug target으로 확정할 단계가 아닙니다.\n\n**연구 의미:** “mitochondrial stress score” 하나를 만드는 대신 **matrix/IMS/inner-membrane별 proteostasis state**를 분리해 모델링하는 것이 좋습니다. 특히 tau–Complex I–RET 연구와 연결하면 `tau state → ETC stress → compartment-specific UPRmt → microglial phenotype`이라는 후속축이 생깁니다.\n\n---\n\n# Senescence·reprogramming·biotech 쪽 이번 주 신호\n\n**Senescence 분야에서는 9월 3일 Nature Aging에 SENESCENCE2030 consensus roadmap이 나왔습니다.** 새 효능실험은 아니지만 메시지는 꽤 중요합니다. 연구자·임상의·기업이 모여 내린 결론이 **“senescent cell이라는 하나의 범주가 아니라 기능적 subtype을 분류하고, 임상적으로 쓸 수 있는 biomarker를 만들고, 환자·조직·시점에 맞춰 senotherapeutic을 골라야 한다”**는 쪽입니다. 이전 주간 브리프의 p16/p21 timing, CDK6 senomorphic, stromal exhaustion 결과와 정확히 같은 방향입니다.  \n[Nature Aging roadmap](https://www.nature.com/articles/s43587-026-01222-y)\n\n**Partial reprogramming에서는 이번 주 신규 효능 데이터는 없지만, Karolinska Institutet의 REJUVIMMUNE 프로젝트가 9월 1일 공식 시작됐습니다.** HSC(hematopoietic stem cell)를 OSK 기반 partial reprogramming으로 선택적으로 젊게 만들고, mRNA therapeutics와 **partial-reprogramming-mimicking cocktails(PRMCs)**도 개발해 혈액·면역계뿐 아니라 전신 aging hallmark와 healthspan이 움직이는지를 보겠다는 프로젝트입니다. 특히 “한 장기를 reprogram하면 다른 장기까지 젊어지는가?”를 명시적인 연구질문으로 잡았습니다. 아직 **연구계획이지 결과가 아닙니다.** EU 지원액은 €252,180이고 2028년 8월까지입니다.  \n[EU CORDIS 프로젝트](https://cordis.europa.eu/project/id/101204756)\n\n**산업 쪽은 대형 longevity financing보다 초기 mitochondrial drug discovery 뉴스가 하나 있었습니다.** 9월 1일 NorthStrive–Yuva Biosciences가 Yuva의 MitoNova AI로 찾은 소분자 4개를 lead nomination 단계로 진전시키는 계약 확대를 SEC에 공시했습니다. 현재 근거는 primary human skeletal muscle cell에서 **ANT1**, 즉 mitochondrial ADP/ATP carrier 관련 단백질 증가를 본 초기 in-vitro 결과이고, 앞으로 differentiated myotube에서 재검증하고 mitochondrial biogenesis panel과 ATP output을 볼 예정입니다. 회사 스스로도 현재 결과가 preliminary in vitro이고 동물·임상 재현을 보장하지 않는다고 명시했습니다. 따라서 **투자 신호라기보다는 watchlist 수준**입니다.  \n\n9월 1일 업데이트된 업계 funding tracker를 포함해 확인한 범위에서는 **이번 7일 안에 NewLimit급의 대형 신규 longevity-specific financing이나 인간 rejuvenation efficacy readout은 없었습니다.**  \n\n---\n\n# 이번 주 우선순위\n\n제가 실제로 원문 읽는 시간을 배분한다면 **Semaglutide Nature → Hippo–IGF2 Cell Stem Cell → tau–cDC1 Nature Neuroscience → epigenetic longevity clock → endothelialized callus organoid → mitochondrial UPRmt** 순입니다.\n\n이번 주 가장 중요한 큰 그림은 세 가지입니다.\n\n**첫째, 이미 임상에서 널리 쓰이는 GLP-1R agonism이 단순 disease treatment가 아니라 geroscience intervention일 가능성이 처음으로 꽤 강하게 lifespan까지 연결됐습니다.** 특히 NAD⁺/sirtuin/IGF1까지 같이 움직였다는 것이 중요합니다.  \n\n**둘째, longevity와 regeneration은 같은 방향으로 신호를 조절할 필요가 없습니다.** 평소에는 IGF1 같은 growth signaling을 억제하면서, 손상 시에는 IGF2 같은 developmental program을 **짧고 국소적으로 재활성화**하는 것이 더 합리적인 architecture일 수 있습니다.  \n\n**셋째, 노화 연구가 점점 “단백질 X를 올리거나 내린다”에서 벗어나고 있습니다.** Tau를 없애지 않고 immune amplification을 차단하고, UPRmt도 전체가 아니라 compartment별로 보고, senescence도 subtype과 timing을 나누는 식입니다. 제가 지금 새로운 longevity 연구/회사를 고른다면 **단일 hallmark를 세게 조작하는 플랫폼보다, 시간·조직·cell state를 구분해 정상의 젊은 범위로 복원하는 기술**에 더 높은 점수를 주겠습니다.\n",
+      "file": "reports/2026-09-07.md",
+      "verification": "기존 리포트 보관 · 개별 주장 재검증 전",
+      "sources": [
+        {
+          "title": "Semaglutide를 늦은 나이에 시작해도 노령 암컷 마우스 수명이 늘었다",
+          "url": "https://www.nature.com/articles/s41586-026-10940-7",
+          "note": "보관 원문에 포함된 실제 링크입니다. 해당 리포트의 개별 주장과 출처의 일치 여부는 재검증 전입니다."
+        },
+        {
+          "title": "노화한 간이 재생하지 못하는 이유 중 하나는 IGF2를 다시 켜지 못하기 때문이다",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42697194/",
+          "note": "보관 원문에 포함된 실제 링크입니다. 해당 리포트의 개별 주장과 출처의 일치 여부는 재검증 전입니다."
+        },
+        {
+          "title": "Tau를 그대로 놔둬도 말초 면역 priming을 차단하니 뇌가 보호됐다",
+          "url": "https://www.nature.com/articles/s41593-026-02427-5",
+          "note": "보관 원문에 포함된 실제 링크입니다. 해당 리포트의 개별 주장과 출처의 일치 여부는 재검증 전입니다."
+        },
+        {
+          "title": "“뼈를 만드는 세포”보다 “임시 재생조직을 만들어 몸이 스스로 뼈를 만들게 한다”",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42692019/",
+          "note": "보관 원문에 포함된 실제 링크입니다. 해당 리포트의 개별 주장과 출처의 일치 여부는 재검증 전입니다."
+        },
+        {
+          "title": "Epigenetic clock은 90세까지 살지는 예측하지만, 정신이 멀쩡한 90세는 구별하지 못했다",
+          "url": "https://academic.oup.com/biomedgerontology/advance-article/doi/10.1093/gerona/glag215/8778776",
+          "note": "보관 원문에 포함된 실제 링크입니다. 해당 리포트의 개별 주장과 출처의 일치 여부는 재검증 전입니다."
+        },
+        {
+          "title": "미토콘드리아 UPR은 항상 보호적인 hormesis가 아니다",
+          "url": "https://www.nature.com/articles/s44400-026-00137-0",
+          "note": "보관 원문에 포함된 실제 링크입니다. 해당 리포트의 개별 주장과 출처의 일치 여부는 재검증 전입니다."
+        },
+        {
+          "title": "Nature Aging roadmap",
+          "url": "https://www.nature.com/articles/s43587-026-01222-y",
+          "note": "보관 원문에 포함된 실제 링크입니다. 해당 리포트의 개별 주장과 출처의 일치 여부는 재검증 전입니다."
+        },
+        {
+          "title": "EU CORDIS 프로젝트",
+          "url": "https://cordis.europa.eu/project/id/101204756",
+          "note": "보관 원문에 포함된 실제 링크입니다. 해당 리포트의 개별 주장과 출처의 일치 여부는 재검증 전입니다."
+        }
+      ]
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-09-07",
+      "title": "연구의 중심을 정상 유지와 제어 지식으로 정리",
+      "body": "변이 예측을 필수 출발점으로 두지 않고, 인간의 정상 작동과 상태 전이 규칙을 이해한다는 사용자 목표를 보존했다.",
+      "cardIds": [
+        "aim-state-machine",
+        "normal-dynamics",
+        "question-design"
+      ],
+      "kind": "방향 정리"
+    },
+    {
+      "date": "2026-09-07",
+      "title": "구조 예측과 결합친화도를 구분",
+      "body": "AlphaFold 3의 구조·신뢰도 출력과 선택성·친화도·세포 내 점유·인과적 조절을 구분해 기록했다.",
+      "cardIds": [
+        "af3-scope",
+        "binding-ladder",
+        "feedback-map"
+      ],
+      "kind": "설명 정정"
+    },
+    {
+      "date": "2026-09-07",
+      "title": "2026 Codebook 논문과 최신 질문 연결",
+      "body": "실험 지도와 범용 학습 모델의 차이, 기존 인식 규칙 모델, 새 TF로 일반화하는 학습 문제를 연결했다.",
+      "cardIds": [
+        "codebook-2026",
+        "question-universal-model",
+        "research-paper-methods",
+        "resource-codebook"
+      ],
+      "kind": "근거 추가"
+    },
+    {
+      "date": "2026-09-07",
+      "title": "실행 전인 연구 후보와 예산 범위 표시",
+      "body": "계산 실험과 회로 분석은 연구 후보로 남겼다. 로컬 모델 실행·클라우드 대여·학습은 수행되지 않았음을 기록했다.",
+      "cardIds": [
+        "question-contribution",
+        "research-normal-circuit",
+        "resource-compute"
+      ],
+      "kind": "상태 정리"
+    },
+    {
+      "date": "2026-09-07",
+      "title": "유전체 모델·버추얼셀·피드백 지도 범위 연결",
+      "body": "AlphaGenome의 분자 측정 예측, 최소 세포의 기전 모형, 세포별 조절망 추론을 목표와 연결했다. TF·RNA 용어도 명시했다.",
+      "cardIds": [
+        "alphagenome-scope",
+        "virtual-cell-gap",
+        "grn-evidence-status",
+        "feedback-map"
+      ],
+      "kind": "근거 추가"
+    }
+  ]
+}
