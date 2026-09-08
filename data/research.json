@@ -2,7 +2,7 @@
   "meta": {
     "title": "노화 연구 노트",
     "description": "인간의 정상 유지와 상태 전이를 이해하고, 노화의 제어점을 찾기 위한 연구 기록.",
-    "updatedAt": "2026-09-08",
+    "updatedAt": "2026-09-09",
     "repoUrl": "https://github.com/superantichrist/aging-research-notebook",
     "siteUrl": "https://superantichrist.github.io/aging-research-notebook/"
   },
@@ -752,7 +752,7 @@
         "시스템 식별",
         "연구 방향"
       ],
-      "updatedAt": "2026-09-08",
+      "updatedAt": "2026-09-09",
       "sections": [
         {
           "heading": "설정할 문제",
@@ -772,7 +772,8 @@
         "aim-state-machine",
         "normal-dynamics",
         "question-design",
-        "tf-klf1-bridge"
+        "tf-klf1-bridge",
+        "alphagenome-atlas-2026"
       ]
     },
     {
@@ -967,7 +968,7 @@
         "유전자 조절",
         "연구 방향"
       ],
-      "updatedAt": "2026-09-07",
+      "updatedAt": "2026-09-09",
       "sections": [
         {
           "heading": "입력과 출력",
@@ -980,6 +981,10 @@
         {
           "heading": "추가로 필요한 연결",
           "body": "현재 세포의 분자 상태와 개입을 받아 다음 시점의 상태를 반복 생성하는 전개 모형은 아니다. 모델의 트랙 예측을 실제 시간경과·개입 반응으로 연결하려면 별도의 모델링과 검증이 필요하다."
+        },
+        {
+          "heading": "2026-09-09: Atlas 공개 반영",
+          "body": "9월 8일 공개된 Atlas는 기존 모델의 전장 유전체 사전계산과 별도 AVI 집계 모델, 조절 모티프 지도를 제공한다. 상세한 차이와 연구 방향은 관련 노트의 AlphaGenome Atlas 카드에 정리했다. 기존 Nature 논문의 11종 출력과 Atlas의 파생 scoring 유형 수를 구분한다."
         }
       ],
       "sources": [
@@ -993,7 +998,8 @@
         "aim-state-machine",
         "af3-scope",
         "binding-ladder",
-        "virtual-cell-gap"
+        "virtual-cell-gap",
+        "alphagenome-atlas-2026"
       ]
     },
     {
@@ -1180,7 +1186,7 @@
         "일반화",
         "연구 방향"
       ],
-      "updatedAt": "2026-09-08",
+      "updatedAt": "2026-09-09",
       "sections": [
         {
           "heading": "기존 비교군",
@@ -1226,7 +1232,8 @@
         "question-universal-model",
         "tf-data-audit",
         "tf-klf1-bridge",
-        "research-sequence-benchmark"
+        "research-sequence-benchmark",
+        "alphagenome-atlas-2026"
       ]
     },
     {
@@ -1331,6 +1338,92 @@
         "tf-learning-methods",
         "research-normal-circuit",
         "binding-ladder"
+      ]
+    },
+    {
+      "id": "alphagenome-atlas-2026",
+      "title": "AlphaGenome Atlas: 조절 지도가 열어주는 연구",
+      "column": "understanding",
+      "type": "신규 공개 자료",
+      "status": "이해 정리",
+      "evidence": "공식 발표·원고·문서 확인",
+      "summary": "90억 SNV 사전계산, AVI 학습 모델, 조절 모티프 지도가 공개됐다. 정상 조절 문법의 탐색과 TF 개입·동역학의 검증을 연결하는 출발점.",
+      "tags": [
+        "AlphaGenome",
+        "TF",
+        "유전자 조절",
+        "연구 방향",
+        "최신 발표"
+      ],
+      "updatedAt": "2026-09-09",
+      "sections": [
+        {
+          "heading": "무엇이 출시됐나",
+          "body": "2026-09-08 AlphaGenome Atlas가 발표됐다. 기존 AlphaGenome의 인간 단일염기 치환 약 90억 개에 대한 예측을 사전 계산한 약 1PB 자료, AVI 영향 점수와 특징별 기여, 조절 모티프 지도를 함께 제공한다. 약 30억 위치마다 가능한 대체 염기 3종을 조사한 범위이며 모든 변이 조합이나 개인별 유전체 상태를 포괄하는 것은 아니다."
+        },
+        {
+          "heading": "새로 학습한 것은 무엇인가",
+          "body": "Atlas의 전장 유전체 예측은 기존 AlphaGenome distilled model을 사용한다. AVI는 별도로 학습한 집계 모델로, AlphaGenome·AlphaMissense·보존성·기능상실 주석 등의 18개 특징을 조건부 가중해 영향 점수를 만든다. gnomAD의 빈도를 학습용 대리 신호로 사용한다. PHRED 20은 전체 점수 중 상위 1%라는 뜻이며 질병 확률 99%나 회춘 효과를 뜻하지 않는다. Atlas 문서의 12개 scoring 유형에는 예측 RNA-seq로부터 계산한 polyadenylation 점수가 포함되므로, 이를 새 AlphaGenome 출력 head의 학습으로 해석하지 않는다."
+        },
+        {
+          "heading": "정상 상태 이해에 유용한 이유",
+          "body": "DNA를 가상으로 한 글자씩 바꾸는 것은 정상 서열의 어느 부분이 조절에 기여하는지 탐색하는 방법이기도 하다. 새 원고는 2,601개 모티프 군집을 분자 출력과 연결한다. 이는 TF 2,601종을 새로 규명했다는 뜻이 아니다. 모티프별 접근성 효과와 전사 효과를 비교할 수 있지만, 모티프 이름과 모델 기여도만으로 해당 세포에서 특정 TF의 직접 인과 작용을 확정할 수 없다."
+        },
+        {
+          "heading": "인간 상태 머신과 남는 간극",
+          "body": "Atlas가 제공하는 것은 DNA 변화에 따른 학습된 분자 출력의 민감도다. TF의 양·인산화·위치·경쟁·시간을 입력해 다음 세포 상태를 계산하는 전이 함수는 아니다. 원고도 TF 발현 변화 같은 trans 작용을 직접 모델링하지 않는다고 명시한다. 따라서 DNA 조절 요소 → 전사 반응의 후보 연결은 강화되지만, 단백질 → TF → 유전자 → 단백질의 피드백이 닫힌 것은 아니다."
+        },
+        {
+          "heading": "연구 방향에 대한 판단",
+          "body": "이하 제안: 특정 정상 세포와 회로를 좁혀 Atlas의 모티프·출력별 지도를 먼저 읽고, Codebook 같은 결합 실험과 실제 TF 개입 데이터를 겹친다. 접근성 변화만 있는 자리와 전사까지 변하는 자리를 비교하고, 독립적인 농도·시간 실험으로 모델이 놓치는 조건을 찾는다. 범용 TF 모델 학습을 필수 첫 단계로 두지 않는다. 이 작업은 아직 실행한 결과가 아니다."
+        },
+        {
+          "heading": "개인 연구자의 접근과 학습 비용",
+          "body": "학술·비상업 포털 조회는 무료로 안내되며, 소개 화면에서 로그인 필요를 확인했다. 사전 계산된 자료를 조회하는 데 1PB를 내려받거나 GPU를 대여할 필요는 없다. 이번에는 공개 설명·원고·가이드를 확인했고 로그인 후 실제 변이 조회는 하지 않았다. 별도 모델을 학습하거나 동적 모형을 검증하는 비용은 계속 별도로 산정해야 한다."
+        },
+        {
+          "heading": "학습 데이터로 재사용할 때의 구분",
+          "body": "2026-09-08 개정 공식 약관은 일반 서비스·출력을 AlphaGenome와 유사한 변이 효과 예측 모델의 학습에 사용하는 것을 제한하고, AVI Score 및 별도 지정된 Permissive Use Downloadable Artifacts에는 예외를 둔다. AVI의 특징별 breakdown은 AVI Score 예외에 포함되지 않는다. 따라서 Atlas 전체를 자유로운 증류용 정답으로 취급하지 않는다. 실제 사용하려는 파일과 제공 경로의 조건을 확인해야 한다."
+        }
+      ],
+      "sources": [
+        {
+          "title": "AlphaGenome Atlas 공식 발표 · 2026-09-08",
+          "url": "https://deepmind.google/blog/alphagenome-atlas-a-predictive-map-of-every-possible-dna-letter-change-in-the-human-genome/",
+          "note": "전장 유전체 사전계산·공개 자원·접근 방식"
+        },
+        {
+          "title": "Cheng et al. · AlphaGenome Atlas 공개 원고",
+          "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphagenome-atlas-a-predictive-map-of-every-possible-dna-letter-change-in-the-human-genome/alphagenome-atlas.pdf",
+          "note": "83쪽 공개 원고. AVI·모티프·cis/trans 범위와 제한"
+        },
+        {
+          "title": "Atlas 공식 학습 가이드",
+          "url": "https://deepmind.google.com/science/alphagenome/learning#the-avi-model-and-scores",
+          "note": "18개 특징, 점수 해석, 모티프 구축"
+        },
+        {
+          "title": "AlphaGenome Atlas 포털",
+          "url": "https://alphagenome.google/atlas",
+          "note": "미로그인 소개 화면·로그인 필요를 2026-09-09 확인"
+        },
+        {
+          "title": "AlphaGenome Services 약관 · 2026-09-08 개정",
+          "url": "https://deepmind.google.com/science/alphagenome/terms",
+          "note": "학습 제한의 범위, AVI와 지정 다운로드 자료의 예외"
+        },
+        {
+          "title": "기반 AlphaGenome · Nature 2026",
+          "url": "https://www.nature.com/articles/s41586-025-10014-0",
+          "note": "DNA 서열에서 기능 유전체 트랙을 예측하는 기반 모델"
+        }
+      ],
+      "related": [
+        "alphagenome-scope",
+        "feedback-map",
+        "tf-learning-methods",
+        "tf-klf1-bridge",
+        "research-normal-circuit"
       ]
     }
   ],
@@ -1646,6 +1739,17 @@
     }
   ],
   "updates": [
+    {
+      "date": "2026-09-09",
+      "title": "AlphaGenome Atlas 공개와 TF 연구 방향 연결",
+      "body": "공식 발표·새 원고·학습 가이드·자료별 이용 범위를 확인했다. 정상 조절 민감도 지도와 TF 농도·시간·피드백 모델의 차이를 정리하고, 결합 실험·실제 개입과 연결하는 연구 후보를 추가했다.",
+      "cardIds": [
+        "alphagenome-atlas-2026",
+        "alphagenome-scope",
+        "tf-learning-methods"
+      ],
+      "kind": "근거·방향 갱신"
+    },
     {
       "date": "2026-09-08",
       "title": "TF 학습 연구의 데이터·방법·비용을 심화 조사",
